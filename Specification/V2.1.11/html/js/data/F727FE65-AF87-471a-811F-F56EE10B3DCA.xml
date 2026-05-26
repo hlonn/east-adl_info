@@ -1,0 +1,9 @@
+tocTab[tocTab.length] = new Array("0.1.9.3:1", "", "Values", "EARoot/EA1/EA9/EA3/EA389.html", "175.png", "1335445900", "0", "", "Logical diagram0","{FF708EC0-70FE-49aa-8102-F7CB869AFD92}");
+tocTab[tocTab.length] = new Array("0.1.9.3:2", "", "EAArrayValue", "EARoot/EA1/EA9/EA3/EA391.html", "5.png", "-1214158573", "0", "", "Class0","{522E6AF4-A0B3-4606-9FA4-75131A3115EC}");
+tocTab[tocTab.length] = new Array("0.1.9.3:3", "", "EABooleanValue", "EARoot/EA1/EA9/EA3/EA392.html", "5.png", "-1292803719", "0", "", "Class0","{26A6AA76-7DC1-4efc-AE80-99EA0F9F892E}");
+tocTab[tocTab.length] = new Array("0.1.9.3:4", "", "EACompositeValue", "EARoot/EA1/EA9/EA3/EA393.html", "5.png", "-30252267", "0", "", "Class0","{C75CA405-1DF7-4732-8BA9-35E62A0A6BD3}");
+tocTab[tocTab.length] = new Array("0.1.9.3:5", "", "EAEnumerationValue", "EARoot/EA1/EA9/EA3/EA394.html", "5.png", "-772602361", "0", "", "Class0","{3D2374C5-E3D6-4dd4-9029-D81A4E41938F}");
+tocTab[tocTab.length] = new Array("0.1.9.3:6", "", "«atpMixedString» EAExpression", "EARoot/EA1/EA9/EA3/EA395.html", "5.png", "1353499236", "0", "", "Class0","{2FCEE92E-A893-4601-AA4D-52CE3A301564}");
+tocTab[tocTab.length] = new Array("0.1.9.3:7", "", "EANumericalValue", "EARoot/EA1/EA9/EA3/EA396.html", "5.png", "159167307", "0", "", "Class0","{76BC30C9-D7F4-4f40-BD77-D87AB50B3E2C}");
+tocTab[tocTab.length] = new Array("0.1.9.3:8", "", "EAStringValue", "EARoot/EA1/EA9/EA3/EA397.html", "5.png", "-273181071", "0", "", "Class0","{F6D6431D-A664-4f4f-BCA0-821C62B7AC74}");
+tocTab[tocTab.length] = new Array("0.1.9.3:9", "", "«atpPrototype» EAValue", "EARoot/EA1/EA9/EA3/EA398.html", "5.png", "1560655261", "0", "", "Class0","{A1C876A3-2D63-4c68-9339-009B0F4E5DFF}");

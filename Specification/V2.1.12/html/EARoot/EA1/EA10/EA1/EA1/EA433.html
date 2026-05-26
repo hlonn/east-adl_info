@@ -1,0 +1,53 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>BehaviorConstraintInternalBinding</title>
+<link href="../../../../../css/ea.css" rel="stylesheet" type="text/css" />
+<script>
+function initPage(src) {	
+	if(parent==this&&(this.location+"").indexOf('EARoot')!=-1)
+		document.location=(this.location+"").substring(0,(this.location+"").indexOf('EARoot'))+"index"+(this.location+"").substring((this.location+"").lastIndexOf('.'))+"?goto="+((this.location+"").substring((this.location+"").indexOf('EARoot')+7,(this.location+"").lastIndexOf('.')).replace(/\//g,':').replace(/EA/g,""));
+	else
+		parent.initPage(src);
+}
+
+function nameClassifier(name, separator)
+{
+  var str = name;
+  var classifierName;
+  var node = document.getElementById('name_classifier');
+  if(node != null)
+  {
+    classifierName = node.innerHTML;
+  }
+  if(classifierName != "")
+  {
+   str += separator + classifierName;
+  }
+  
+  return str;
+}
+</script>
+</head>
+<body onload="initPage(this);" class="Content">
+<div class="PageBody">
+	
+<img src="EA434.png" usemap="#EA434" border="0" />
+
+<MAP NAME="EA434">
+<area shape="rect" coords="993,368,1159,448" href="../../../EA1/EA5/EA87.html" target="_self">
+<area shape="rect" coords="992,135,1182,218" href="../../../EA1/EA4/EA67.html" target="_self">
+<area shape="rect" coords="388,413,757,522" href="EA441.html" target="_self">
+<area shape="rect" coords="388,76,752,170" href="EA440.html" target="_self">
+<area shape="rect" coords="993,466,1157,560" href="../../../EA1/EA5/EA89.html" target="_self">
+<area shape="rect" coords="992,10,1157,124" href="../../../EA1/EA4/EA63.html" target="_self">
+<area shape="rect" coords="10,29,191,562" href="../EA427.html" target="_self">
+</MAP>
+
+	<div class="ObjectTitle">BehaviorConstraintInternalBinding : Class diagram</div>
+	
+</div>
+ 
+</body>
+</html>

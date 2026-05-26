@@ -1,0 +1,57 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>ArtifactLevelVariationManagement</title>
+<link href="../../../css/ea.css" rel="stylesheet" type="text/css" />
+<script>
+function initPage(src) {	
+	if(parent==this&&(this.location+"").indexOf('EARoot')!=-1)
+		document.location=(this.location+"").substring(0,(this.location+"").indexOf('EARoot'))+"index"+(this.location+"").substring((this.location+"").lastIndexOf('.'))+"?goto="+((this.location+"").substring((this.location+"").indexOf('EARoot')+7,(this.location+"").lastIndexOf('.')).replace(/\//g,':').replace(/EA/g,""));
+	else
+		parent.initPage(src);
+}
+
+function nameClassifier(name, separator)
+{
+  var str = name;
+  var classifierName;
+  var node = document.getElementById('name_classifier');
+  if(node != null)
+  {
+    classifierName = node.innerHTML;
+  }
+  if(classifierName != "")
+  {
+   str += separator + classifierName;
+  }
+  
+  return str;
+}
+</script>
+</head>
+<body onload="initPage(this);" class="Content">
+<div class="PageBody">
+	
+<img src="EA130.png" usemap="#EA130" border="0" />
+
+<MAP NAME="EA130">
+<area shape="rect" coords="14,74,110,126" href="EA139.html" target="_self">
+<area shape="rect" coords="490,10,635,98" href="../EA1/EA2/EA38.html" target="_self">
+<area shape="rect" coords="11,217,154,293" href="../EA9/EA1/EA369.html" target="_self">
+<area shape="rect" coords="494,114,634,166" href="EA138.html" target="_self">
+<area shape="rect" coords="197,36,348,164" href="EA131.html" target="_self">
+<area shape="rect" coords="204,374,356,533" href="EA143.html" target="_self">
+<area shape="rect" coords="509,474,666,546" href="EA140.html" target="_self">
+<area shape="rect" coords="508,382,747,458" href="../EA1/EA2/EA32.html" target="_self">
+<area shape="rect" coords="633,186,776,344" href="../EA1/EA2/EA40.html" target="_self">
+<area shape="rect" coords="382,197,566,274" href="EA144.html" target="_self">
+</MAP>
+
+	<div class="ObjectTitle">ArtifactLevelVariationManagement : Class diagram</div>
+	<div class="ObjectDetailsNotes">Diagram depicting the elements involved in artifact-level variation management.</div>
+
+</div>
+ 
+</body>
+</html>

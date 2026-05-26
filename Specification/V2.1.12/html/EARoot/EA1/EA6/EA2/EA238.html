@@ -1,0 +1,57 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>TimingConstraints2</title>
+<link href="../../../../css/ea.css" rel="stylesheet" type="text/css" />
+<script>
+function initPage(src) {	
+	if(parent==this&&(this.location+"").indexOf('EARoot')!=-1)
+		document.location=(this.location+"").substring(0,(this.location+"").indexOf('EARoot'))+"index"+(this.location+"").substring((this.location+"").lastIndexOf('.'))+"?goto="+((this.location+"").substring((this.location+"").indexOf('EARoot')+7,(this.location+"").lastIndexOf('.')).replace(/\//g,':').replace(/EA/g,""));
+	else
+		parent.initPage(src);
+}
+
+function nameClassifier(name, separator)
+{
+  var str = name;
+  var classifierName;
+  var node = document.getElementById('name_classifier');
+  if(node != null)
+  {
+    classifierName = node.innerHTML;
+  }
+  if(classifierName != "")
+  {
+   str += separator + classifierName;
+  }
+  
+  return str;
+}
+</script>
+</head>
+<body onload="initPage(this);" class="Content">
+<div class="PageBody">
+	
+<img src="EA239.png" usemap="#EA239" border="0" />
+
+<MAP NAME="EA239">
+<area shape="rect" coords="318,505,440,633" href="EA246.html" target="_self">
+<area shape="rect" coords="449,552,600,602" href="EA245.html" target="_self">
+<area shape="rect" coords="163,495,298,565" href="EA250.html" target="_self">
+<area shape="rect" coords="161,414,304,484" href="EA244.html" target="_self">
+<area shape="rect" coords="161,333,281,403" href="EA243.html" target="_self">
+<area shape="rect" coords="164,252,284,322" href="EA253.html" target="_self">
+<area shape="rect" coords="161,151,281,241" href="EA252.html" target="_self">
+<area shape="rect" coords="10,22,100,588" href="../EA204.html" target="_self">
+<area shape="rect" coords="464,10,570,501" href="../EA209.html" target="_self">
+<area shape="rect" coords="161,14,281,140" href="EA256.html" target="_self">
+</MAP>
+
+	<div class="ObjectTitle">TimingConstraints2 : Class diagram</div>
+	<div class="ObjectDetailsNotes">The second of two sets with TADL2 constraints with attributes of type TimingExpression and references to events. Also shown is the ComparisonConstraint with attributes of type TimingExpression.</div>
+
+</div>
+ 
+</body>
+</html>

@@ -1,0 +1,35 @@
+; Hi-Tech Car
+
+/replace menu-spacing 15
+
+/define menu-begin
+/begin
+  <table border="0" style="border-collapse: collapse" height="100%" cellpadding="0" cellspacing="0" class="menu" align="left">
+    <tr>
+/end
+
+/define menu-end
+/begin
+    </tr>
+  </table>
+/end
+
+/define menu-item
+/begin
+  <td align=center><a href="$menu-item-url$">$menu-item-text$</a></td>
+/end
+
+/define menu-item-active
+/begin
+  <td align=center><a href="$menu-item-url$">$menu-item-text$</a></td>
+/end
+
+/define menu-item-separator
+/begin
+    <td width="$menu-spacing$">&nbsp;</td>
+/end
+
+
+
+
+/replace image-folder /images/hi-tech-car

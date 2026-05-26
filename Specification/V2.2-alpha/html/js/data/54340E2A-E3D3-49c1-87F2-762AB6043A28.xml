@@ -1,0 +1,4 @@
+tocTab[tocTab.length] = new Array("0.9.4:1", "", "UserAttributes", "EARoot/EA9/EA4/EA432.htm", "175.png", "60", "0", "", "Logical diagram0","{1A78DB16-8F54-40e3-8DED-F440AA54CB07}");
+tocTab[tocTab.length] = new Array("0.9.4:2", "", "UserAttributeDefinition", "EARoot/EA9/EA4/EA435.htm", "5.png", "E281", "0", "", "Class0","{C6168EF6-BF21-483a-AB57-29476CFCBB8B}");
+tocTab[tocTab.length] = new Array("0.9.4:3", "", "UserAttributedElement", "EARoot/EA9/EA4/EA436.htm", "5.png", "E280", "0", "", "Class0","{A1219C54-EAEF-43a3-A1AB-5B0632893861}");
+tocTab[tocTab.length] = new Array("0.9.4:4", "", "UserElementType", "EARoot/EA9/EA4/EA437.htm", "5.png", "E279", "0", "", "Class0","{2828A38E-2714-4a98-A042-2C89C672D2A0}");

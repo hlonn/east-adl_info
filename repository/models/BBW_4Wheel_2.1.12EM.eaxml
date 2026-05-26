@@ -1,0 +1,2534 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EAXML xmlns="http://east-adl.info/2.1.12" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://east-adl.info/2.1.12 eastadl_2-1-12.xsd">
+  <TOP-LEVEL-PACKAGES>
+    <EA-PACKAGE UUID="7767d152-b6f0-411d-bce4-4ec92162b39b">
+      <SHORT-NAME>EASTADLExtensionElements</SHORT-NAME>
+      <SUB-PACKAGES>
+        <EA-PACKAGE>
+          <SHORT-NAME>VerificationValidation</SHORT-NAME>
+          <NAME></NAME>
+          <SUB-PACKAGES>
+            <EA-PACKAGE>
+              <SHORT-NAME>TestEquipment</SHORT-NAME>
+              <SUB-PACKAGES>
+                <EA-PACKAGE>
+                  <SHORT-NAME>FunctionalPackage</SHORT-NAME>
+                  <ELEMENTS>
+                    <DESIGN-FUNCTION-TYPE UUID="">
+                      <SHORT-NAME>FIFunction</SHORT-NAME>
+                      <IS-ELEMENTARY>true</IS-ELEMENTARY>
+                    </DESIGN-FUNCTION-TYPE>
+                    <DESIGN-FUNCTION-TYPE UUID="366e8a9f-cff4-4ff7-a1a5-68a9197db314">
+                      <SHORT-NAME>LocalBBW_FDA</SHORT-NAME>
+                      <IS-ELEMENTARY>false</IS-ELEMENTARY>
+                      <PORTS>
+                        <FUNCTION-FLOW-PORT>
+                          <SHORT-NAME>WheelSpeedIn</SHORT-NAME>
+                          <DIRECTION>IN</DIRECTION>
+                          <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_WheelSpeedType</TYPE-TREF>
+                        </FUNCTION-FLOW-PORT>
+                        <FUNCTION-FLOW-PORT UUID="">
+                          <SHORT-NAME>BrakeTorque</SHORT-NAME>
+                          <CATEGORY>c</CATEGORY>
+                          <NAME></NAME>
+                          <DIRECTION>OUT</DIRECTION>
+                          <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+                        </FUNCTION-FLOW-PORT>
+                        <FUNCTION-FLOW-PORT UUID="">
+                          <SHORT-NAME>Rotation</SHORT-NAME>
+                          <DIRECTION>IN</DIRECTION>
+                          <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyFloatDatatype</TYPE-TREF>
+                        </FUNCTION-FLOW-PORT>
+                        <FUNCTION-FLOW-PORT UUID="26d5cd15-9efd-4182-9ac7-bc9353ca37c1">
+                          <SHORT-NAME>RequestedTorqueIn</SHORT-NAME>
+                          <NAME></NAME>
+                          <DIRECTION>IN</DIRECTION>
+                          <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+                        </FUNCTION-FLOW-PORT>
+                      </PORTS>
+                      <CONNECTORS>
+                        <FUNCTION-CONNECTOR UUID="ae82ec7d-a5b3-4096-89ce-a88a1a90470f">
+                          <SHORT-NAME>GlobalCtrlTorqueFL_ABS_FL</SHORT-NAME>
+                          <PORT-IREFS>
+                            <PORT-IREF>
+                              <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/LocalBBW_FDA/pGlobalBrakeCtrl</FUNCTION-PROTOTYPE-REF>
+                              <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/BrakeTorqueFL</FUNCTION-PORT-REF>
+                            </PORT-IREF>
+                            <PORT-IREF>
+                              <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/LocalBBW_FDA/ABS_FL_Pt</FUNCTION-PROTOTYPE-REF>
+                              <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/ABS_T/RequestedTorqueIn</FUNCTION-PORT-REF>
+                            </PORT-IREF>
+                          </PORT-IREFS>
+                        </FUNCTION-CONNECTOR>
+                        <FUNCTION-CONNECTOR>
+                          <SHORT-NAME>DriverTorqueReqOut_DriverTorqueReqIn</SHORT-NAME>
+                          <PORT-IREFS>
+                            <PORT-IREF>
+                              <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/LocalBBW_FDA/pGlobalBrakeCtrl</FUNCTION-PROTOTYPE-REF>
+                              <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/DriverReqTorqueIn</FUNCTION-PORT-REF>
+                            </PORT-IREF>
+                            <PORT-IREF>
+                              <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/LocalBBW_FDA/pBrakeTorqMap</FUNCTION-PROTOTYPE-REF>
+                              <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/BrakeTorqMap/DriverReqTorqOut</FUNCTION-PORT-REF>
+                            </PORT-IREF>
+                          </PORT-IREFS>
+                        </FUNCTION-CONNECTOR>
+                        <FUNCTION-CONNECTOR>
+                          <SHORT-NAME>ABSFLOUT_LDMAcuatorFL</SHORT-NAME>
+                          <PORT-IREFS>
+                            <PORT-IREF>
+                              <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/LocalBBW_FDA/ABS_FL_Pt</FUNCTION-PROTOTYPE-REF>
+                              <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/ABS_T/ABSBrakeTorqueOut</FUNCTION-PORT-REF>
+                            </PORT-IREF>
+                            <PORT-IREF>
+                              <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/LocalBBW_FDA/pLDM_Brake_FL</FUNCTION-PROTOTYPE-REF>
+                              <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/BrakeActuatorLDM/TorqCmdIn</FUNCTION-PORT-REF>
+                            </PORT-IREF>
+                          </PORT-IREFS>
+                        </FUNCTION-CONNECTOR>
+                        <FUNCTION-CONNECTOR>
+                          <SHORT-NAME>LDMAcuatorFL_ActuatorFL</SHORT-NAME>
+                          <PORT-IREFS>
+                            <PORT-IREF>
+                              <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/LocalBBW_FDA/pLDM_Brake_FL</FUNCTION-PROTOTYPE-REF>
+                              <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/BrakeActuatorLDM/ElSignalOut</FUNCTION-PORT-REF>
+                            </PORT-IREF>
+                            <PORT-IREF>
+                              <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/LocalBBW_FDA/pHW_Brake_FL</FUNCTION-PROTOTYPE-REF>
+                              <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/HW_Brake_T/ElSignalIn</FUNCTION-PORT-REF>
+                            </PORT-IREF>
+                          </PORT-IREFS>
+                        </FUNCTION-CONNECTOR>
+                        <FUNCTION-CONNECTOR>
+                          <SHORT-NAME>LDMEncoderFLOut_GlobalCtrlFLIn</SHORT-NAME>
+                          <PORT-IREFS>
+                            <PORT-IREF>
+                              <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/LocalBBW_FDA/pLDM_Sensor_FL</FUNCTION-PROTOTYPE-REF>
+                              <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/WhlSpdSensorLDM_T/WheelSpeedOut</FUNCTION-PORT-REF>
+                            </PORT-IREF>
+                            <PORT-IREF>
+                              <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/LocalBBW_FDA/pGlobalBrakeCtrl</FUNCTION-PROTOTYPE-REF>
+                              <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/WheelSpeed_FLIn</FUNCTION-PORT-REF>
+                            </PORT-IREF>
+                          </PORT-IREFS>
+                        </FUNCTION-CONNECTOR>
+                        <FUNCTION-CONNECTOR>
+                          <SHORT-NAME>EncoderFL_LDMEncoderFL</SHORT-NAME>
+                          <PORT-IREFS>
+                            <PORT-IREF>
+                              <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/LocalBBW_FDA/pHW_Encoder_FL</FUNCTION-PROTOTYPE-REF>
+                              <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/HW_Encoder_T/TicksOut</FUNCTION-PORT-REF>
+                            </PORT-IREF>
+                            <PORT-IREF>
+                              <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/LocalBBW_FDA/pLDM_Sensor_FL</FUNCTION-PROTOTYPE-REF>
+                              <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/WhlSpdSensorLDM_T/TicksIn</FUNCTION-PORT-REF>
+                            </PORT-IREF>
+                          </PORT-IREFS>
+                        </FUNCTION-CONNECTOR>
+                        <FUNCTION-CONNECTOR>
+                          <SHORT-NAME>LDMEncoderFLOut_ABSFLIn</SHORT-NAME>
+                          <PORT-IREFS>
+                            <PORT-IREF>
+                              <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/LocalBBW_FDA/pLDM_Sensor_FL</FUNCTION-PROTOTYPE-REF>
+                              <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/WhlSpdSensorLDM_T/WheelSpeedOut</FUNCTION-PORT-REF>
+                            </PORT-IREF>
+                            <PORT-IREF>
+                              <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/LocalBBW_FDA/ABS_FL_Pt</FUNCTION-PROTOTYPE-REF>
+                              <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/ABS_T/WheelSpeedIn</FUNCTION-PORT-REF>
+                            </PORT-IREF>
+                          </PORT-IREFS>
+                        </FUNCTION-CONNECTOR>
+                      </CONNECTORS>
+                      <PARTS>
+                        <DESIGN-FUNCTION-PROTOTYPE UUID="a8c98aa2-0d57-4435-b838-b9846e7c3393">
+                          <SHORT-NAME>ABS_FL_Pt</SHORT-NAME>
+                          <TYPE-TREF TYPE="DESIGN-FUNCTION-TYPE">/DesignLevelElements/FCN/ABS_T</TYPE-TREF>
+                        </DESIGN-FUNCTION-PROTOTYPE>
+                        <DESIGN-FUNCTION-PROTOTYPE>
+                          <SHORT-NAME>pLDM_Brake_FL</SHORT-NAME>
+                          <TYPE-TREF TYPE="LOCAL-DEVICE-MANAGER">/DesignLevelElements/FCN/BrakeActuatorLDM</TYPE-TREF>
+                        </DESIGN-FUNCTION-PROTOTYPE>
+                        <DESIGN-FUNCTION-PROTOTYPE>
+                          <SHORT-NAME>pHW_Brake_FL</SHORT-NAME>
+                          <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/HW_Brake_T</TYPE-TREF>
+                        </DESIGN-FUNCTION-PROTOTYPE>
+                        <DESIGN-FUNCTION-PROTOTYPE>
+                          <SHORT-NAME>pLDM_Sensor_FL</SHORT-NAME>
+                          <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/WhlSpdSensorLDM_T</TYPE-TREF>
+                        </DESIGN-FUNCTION-PROTOTYPE>
+                        <DESIGN-FUNCTION-PROTOTYPE>
+                          <SHORT-NAME>pHW_Encoder_FL</SHORT-NAME>
+                          <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/HW_Encoder_T</TYPE-TREF>
+                        </DESIGN-FUNCTION-PROTOTYPE>
+                        <DESIGN-FUNCTION-PROTOTYPE>
+                          <SHORT-NAME>pGlobalBrakeCtrl</SHORT-NAME>
+                          <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/GlobalBrakeController</TYPE-TREF>
+                        </DESIGN-FUNCTION-PROTOTYPE>
+                        <DESIGN-FUNCTION-PROTOTYPE>
+                          <SHORT-NAME>pBrakeTorqMap</SHORT-NAME>
+                          <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/BrakeTorqMap</TYPE-TREF>
+                        </DESIGN-FUNCTION-PROTOTYPE>
+                      </PARTS>
+                    </DESIGN-FUNCTION-TYPE>
+                    <DESIGN-FUNCTION-TYPE>
+                      <SHORT-NAME>SubjectSystemFDA</SHORT-NAME>
+                      <IS-ELEMENTARY>false</IS-ELEMENTARY>
+                      <PARTS>
+                        <DESIGN-FUNCTION-PROTOTYPE>
+                          <SHORT-NAME>pFI</SHORT-NAME>
+                          <TYPE-TREF TYPE="DESIGN-FUNCTION-TYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/FIFunction</TYPE-TREF>
+                        </DESIGN-FUNCTION-PROTOTYPE>
+                        <DESIGN-FUNCTION-PROTOTYPE>
+                          <SHORT-NAME>pABSFcn</SHORT-NAME>
+                          <TYPE-TREF TYPE="DESIGN-FUNCTION-TYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/LocalBBW_FDA</TYPE-TREF>
+                        </DESIGN-FUNCTION-PROTOTYPE>
+                      </PARTS>
+                    </DESIGN-FUNCTION-TYPE>
+                    <FUNCTION-BEHAVIOR>
+                      <SHORT-NAME>FaultInjectionBehavior</SHORT-NAME>
+                      <NAME></NAME>
+                      <PATH>\Behaviors\IOFaultinjectionTimeValues.vi</PATH>
+                      <REPRESENTATION>OTHER</REPRESENTATION>
+                      <FUNCTION-REF TYPE="DESIGN-FUNCTION-TYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/FIFunction</FUNCTION-REF>
+                    </FUNCTION-BEHAVIOR>
+                  </ELEMENTS>
+                </EA-PACKAGE>
+                <EA-PACKAGE>
+                  <SHORT-NAME>HWPackage</SHORT-NAME>
+                  <ELEMENTS>
+                    <HARDWARE-COMPONENT-TYPE>
+                      <SHORT-NAME>TestSubjectHDA</SHORT-NAME>
+                      <PARTS>
+                        <HARDWARE-COMPONENT-PROTOTYPE>
+                          <SHORT-NAME>pFIDevice</SHORT-NAME>
+                          <TYPE-TREF TYPE="HARDWARE-COMPONENT-TYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/HWPackage/FIDevice</TYPE-TREF>
+                        </HARDWARE-COMPONENT-PROTOTYPE>
+                        <HARDWARE-COMPONENT-PROTOTYPE>
+                          <SHORT-NAME>pWheelECU</SHORT-NAME>
+                          <TYPE-TREF TYPE="NODE">/DesignLevelElements/HW/BrakeFlexECU_T</TYPE-TREF>
+                        </HARDWARE-COMPONENT-PROTOTYPE>
+                      </PARTS>
+                    </HARDWARE-COMPONENT-TYPE>
+                    <HARDWARE-COMPONENT-TYPE>
+                      <SHORT-NAME>FIDevice</SHORT-NAME>
+                      <NAME></NAME>
+                    </HARDWARE-COMPONENT-TYPE>
+                  </ELEMENTS>
+                </EA-PACKAGE>
+              </SUB-PACKAGES>
+              <ELEMENTS>
+                <DESIGN-LEVEL>
+                  <SHORT-NAME>TestSubjectDL</SHORT-NAME>
+                  <OWNED-RELATIONSHIPS>
+                    <REALIZATION>
+                      <SHORT-NAME>VVTarget</SHORT-NAME>
+                      <REALIZED-IREFS>
+                        <REALIZED-IREF>
+                          <IDENTIFIABLE-TARGET-REF TYPE="VV-TARGET">/EASTADLExtensionElements/VerificationValidation/vv/vvTargetABSFcn</IDENTIFIABLE-TARGET-REF>
+                        </REALIZED-IREF>
+                      </REALIZED-IREFS>
+                      <REALIZED-BY-IREFS>
+                        <REALIZED-BY-IREF>
+                          <IDENTIFIABLE-TARGET-REF TYPE="DESIGN-FUNCTION-TYPE">/DesignLevelElements/FCN/ABS_T</IDENTIFIABLE-TARGET-REF>
+                        </REALIZED-BY-IREF>
+                      </REALIZED-BY-IREFS>
+                    </REALIZATION>
+                    <REALIZATION>
+                      <SHORT-NAME>VVStimuli</SHORT-NAME>
+                      <REALIZED-IREFS>
+                        <REALIZED-IREF>
+                          <IDENTIFIABLE-TARGET-REF TYPE="VV-STIMULI">/EASTADLExtensionElements/VerificationValidation/vv/vvCase/vvProcedure/vvStimuli</IDENTIFIABLE-TARGET-REF>
+                        </REALIZED-IREF>
+                      </REALIZED-IREFS>
+                      <REALIZED-BY-IREFS>
+                        <REALIZED-BY-IREF>
+                          <IDENTIFIABLE-TARGET-REF TYPE="DESIGN-FUNCTION-TYPE">/DesignLevelElements/FCN/ABS_T</IDENTIFIABLE-TARGET-REF>
+                        </REALIZED-BY-IREF>
+                      </REALIZED-BY-IREFS>
+                    </REALIZATION>
+                  </OWNED-RELATIONSHIPS>
+                  <FUNCTIONAL-DESIGN-ARCHITECTURE UUID="">
+                    <SHORT-NAME>pSubjectFDA</SHORT-NAME>
+                    <TYPE-TREF TYPE="DESIGN-FUNCTION-TYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/FunctionalPackage/SubjectSystemFDA</TYPE-TREF>
+                  </FUNCTIONAL-DESIGN-ARCHITECTURE>
+                  <HARDWARE-DESIGN-ARCHITECTURE>
+                    <SHORT-NAME>pSubjectHDA</SHORT-NAME>
+                    <TYPE-TREF TYPE="HARDWARE-COMPONENT-TYPE">/EASTADLExtensionElements/VerificationValidation/TestEquipment/HWPackage/TestSubjectHDA</TYPE-TREF>
+                  </HARDWARE-DESIGN-ARCHITECTURE>
+                </DESIGN-LEVEL>
+                <FUNCTION-BEHAVIOR>
+                  <SHORT-NAME>StimuliStreams</SHORT-NAME>
+                  <PATH>path</PATH>
+                  <REPRESENTATION>OTHER</REPRESENTATION>
+                </FUNCTION-BEHAVIOR>
+                <FUNCTION-BEHAVIOR>
+                  <SHORT-NAME>ResponseStreams</SHORT-NAME>
+                  <PATH>path TODO</PATH>
+                  <REPRESENTATION>OTHER</REPRESENTATION>
+                </FUNCTION-BEHAVIOR>
+              </ELEMENTS>
+            </EA-PACKAGE>
+          </SUB-PACKAGES>
+          <ELEMENTS>
+            <VERIFICATION-VALIDATION>
+              <SHORT-NAME>vv</SHORT-NAME>
+              <VV-TARGETS>
+                <VV-TARGET>
+                  <SHORT-NAME>vvTargetABSFcn</SHORT-NAME>
+                </VV-TARGET>
+              </VV-TARGETS>
+              <VV-CASES>
+                <VV-CASE>
+                  <SHORT-NAME>vvCase</SHORT-NAME>
+                  <VV-TARGET-REFS>
+                    <VV-TARGET-REF TYPE="VV-TARGET">/EASTADLExtensionElements/VerificationValidation/VVTargetABSFcn</VV-TARGET-REF>
+                  </VV-TARGET-REFS>
+                  <VV-PROCEDURES>
+                    <VV-PROCEDURE>
+                      <SHORT-NAME>vvProcedure</SHORT-NAME>
+                      <NAME></NAME>
+                      <VV-STIMULIS>
+                        <VV-STIMULI>
+                          <SHORT-NAME>vvStimuli</SHORT-NAME>
+                        </VV-STIMULI>
+                      </VV-STIMULIS>
+                      <VV-INTENDED-OUTCOMES>
+                        <VV-INTENDED-OUTCOME>
+                          <SHORT-NAME>vvIntendedOutcome</SHORT-NAME>
+                        </VV-INTENDED-OUTCOME>
+                      </VV-INTENDED-OUTCOMES>
+                    </VV-PROCEDURE>
+                  </VV-PROCEDURES>
+                </VV-CASE>
+              </VV-CASES>
+            </VERIFICATION-VALIDATION>
+          </ELEMENTS>
+        </EA-PACKAGE>
+        <EA-PACKAGE>
+          <SHORT-NAME>DependabilityPackage</SHORT-NAME>
+          <SUB-PACKAGES>
+            <EA-PACKAGE>
+              <SHORT-NAME>EM_Datatypes</SHORT-NAME>
+              <ELEMENTS>
+                <ENUMERATION>
+                  <SHORT-NAME>ErrorType</SHORT-NAME>
+                  <LITERALS>
+                    <ENUMERATION-LITERAL>
+                      <SHORT-NAME>NonFailure</SHORT-NAME>
+                    </ENUMERATION-LITERAL>
+                    <ENUMERATION-LITERAL>
+                      <SHORT-NAME>Failure</SHORT-NAME>
+                    </ENUMERATION-LITERAL>
+                  </LITERALS>
+                </ENUMERATION>
+              </ELEMENTS>
+            </EA-PACKAGE>
+          </SUB-PACKAGES>
+          <ELEMENTS>
+            <DEPENDABILITY>
+              <FAULT-FAILURES>
+                <FAULT-FAILURE>
+                  <SHORT-NAME>TorqueFailure</SHORT-NAME>
+                  <TEXT>This elements defines when TorqueFailure occurs (when value is Failure)</TEXT>
+                  <ANOMALY-IREF>
+                    <ANOMALY-REF TYPE="FAILURE-OUT-PORT">/EASTADLExtensionElements/DependabilityPackage//BrakeTorqueCalc_EM/FPOut</ANOMALY-REF>
+                    <ERROR-MODEL-PROTOTYPE-REF>/EASTADLExtensionElements/DependabilityPackage//TopErrorModelFDA/pBrakeTorqueCalc_EM</ERROR-MODEL-PROTOTYPE-REF>
+                  </ANOMALY-IREF>
+                  <FAULT-FAILURE-VALUE>
+                    <EA-ENUMERATION-VALUE>
+                      <TYPE-TREF TYPE="ENUMERATION">/EASTADLExtensionElements/DependabilityPackage/EM_Datatypes/ErrorType</TYPE-TREF>
+                      <VALUE-REFS>
+                        <VALUE-REF TYPE="ENUMERATION-LITERAL">/EASTADLExtensionElements/DependabilityPackage/EM_Datatypes/ErrorType/Failure</VALUE-REF>
+                      </VALUE-REFS>
+                    </EA-ENUMERATION-VALUE>
+                  </FAULT-FAILURE-VALUE>
+                </FAULT-FAILURE>
+              </FAULT-FAILURES>
+              <SAFETY-CONSTRAINTS>
+                <SAFETY-CONSTRAINT UUID="">
+                  <SHORT-NAME>TorqueFailure_ASIL_B</SHORT-NAME>
+                  <CATEGORY></CATEGORY>
+                  <TEXT>This is the ASIL definition of TorqueFailure</TEXT>
+                  <ASIL-VALUE>ASIL_B</ASIL-VALUE>
+                  <CONSTRAINED-FAULT-FAILURE-REFS>
+                    <CONSTRAINED-FAULT-FAILURE-REF TYPE="FAULT-FAILURE">/EASTADLExtensionElements/DependabilityPackage//TorqueFailure</CONSTRAINED-FAULT-FAILURE-REF>
+                  </CONSTRAINED-FAULT-FAILURE-REFS>
+                </SAFETY-CONSTRAINT>
+              </SAFETY-CONSTRAINTS>
+              <ERROR-MODEL-TYPES>
+                <ERROR-MODEL-TYPE>
+                  <SHORT-NAME>TopErrorModelFDA</SHORT-NAME>
+                  <FAULT-FAILURE-CONNECTORS>
+                    <FAULT-FAILURE-PROPAGATION-LINK>
+                      <FROM-PORT-IREF>
+                        <FAULT-FAILURE-PORT-REF TYPE="FAILURE-OUT-PORT">/EASTADLExtensionElements/DependabilityPackage//PedalLDM_EM/FPOut</FAULT-FAILURE-PORT-REF>
+                        <ERROR-MODEL-PROTOTYPE-REF>/EASTADLExtensionElements/DependabilityPackage//TopErrorModelFDA/pPedalLDM_EM</ERROR-MODEL-PROTOTYPE-REF>
+                      </FROM-PORT-IREF>
+                      <TO-PORT-IREF>
+                        <FAULT-FAILURE-PORT-REF TYPE="FAULT-IN-PORT">/EASTADLExtensionElements/DependabilityPackage//BrakeTorqueCalc_EM/FPIn</FAULT-FAILURE-PORT-REF>
+                        <ERROR-MODEL-PROTOTYPE-REF>/EASTADLExtensionElements/DependabilityPackage//TopErrorModelFDA/pBrakeTorqueCalc_EM</ERROR-MODEL-PROTOTYPE-REF>
+                      </TO-PORT-IREF>
+                    </FAULT-FAILURE-PROPAGATION-LINK>
+                  </FAULT-FAILURE-CONNECTORS>
+                  <PARTS>
+                    <ERROR-MODEL-PROTOTYPE>
+                      <SHORT-NAME>pPedalLDM_EM</SHORT-NAME>
+                      <TYPE-TREF TYPE="ERROR-MODEL-TYPE">/EASTADLExtensionElements/DependabilityPackage//PedalLDM_EM</TYPE-TREF>
+                      <HW-TARGET-IREFS>
+                        <HW-TARGET-IREF/>
+                      </HW-TARGET-IREFS>
+                    </ERROR-MODEL-PROTOTYPE>
+                    <ERROR-MODEL-PROTOTYPE>
+                      <SHORT-NAME>pBrakeTorqueCalc_EM</SHORT-NAME>
+                      <TYPE-TREF TYPE="ERROR-MODEL-TYPE">/EASTADLExtensionElements/DependabilityPackage//BrakeTorqueCalc_EM</TYPE-TREF>
+                      <HW-TARGET-IREFS>
+                        <HW-TARGET-IREF/>
+                      </HW-TARGET-IREFS>
+                    </ERROR-MODEL-PROTOTYPE>
+                  </PARTS>
+                </ERROR-MODEL-TYPE>
+                <ERROR-MODEL-TYPE>
+                  <SHORT-NAME>BrakeTorqueCalc_EM</SHORT-NAME>
+                  <NAME></NAME>
+                  <ERROR-BEHAVIOR-DESCRIPTIONS>
+                    <ERROR-BEHAVIOR>
+                      <SHORT-NAME>BrakeTorqueFailureLogic</SHORT-NAME>
+                      <NAME></NAME>
+                      <FAILURE-LOGIC>Failure-FPOut&lt;=Failure-InternalFailure OR Failure-FPIn</FAILURE-LOGIC>
+                      <TYPE>HIP_HOPS</TYPE>
+                    </ERROR-BEHAVIOR>
+                  </ERROR-BEHAVIOR-DESCRIPTIONS>
+                  <EXTERNAL-FAULTS>
+                    <FAULT-IN-PORT>
+                      <SHORT-NAME>FPIn</SHORT-NAME>
+                      <TYPE-TREF TYPE="ENUMERATION">/EASTADLExtensionElements/DependabilityPackage/EM_Datatypes/ErrorType</TYPE-TREF>
+                    </FAULT-IN-PORT>
+                  </EXTERNAL-FAULTS>
+                  <FAILURES>
+                    <FAILURE-OUT-PORT>
+                      <SHORT-NAME>FPOut</SHORT-NAME>
+                      <TYPE-TREF TYPE="ENUMERATION">/EASTADLExtensionElements/DependabilityPackage/EM_Datatypes/ErrorType</TYPE-TREF>
+                    </FAILURE-OUT-PORT>
+                  </FAILURES>
+                  <INTERNAL-FAULTS>
+                    <INTERNAL-FAULT-PROTOTYPE>
+                      <SHORT-NAME>InternalFault</SHORT-NAME>
+                      <TYPE-TREF TYPE="ENUMERATION">/EASTADLExtensionElements/DependabilityPackage/EM_Datatypes/ErrorType</TYPE-TREF>
+                    </INTERNAL-FAULT-PROTOTYPE>
+                  </INTERNAL-FAULTS>
+                </ERROR-MODEL-TYPE>
+                <ERROR-MODEL-TYPE>
+                  <SHORT-NAME>PedalLDM_EM</SHORT-NAME>
+                  <NAME></NAME>
+                  <ERROR-BEHAVIOR-DESCRIPTIONS>
+                    <ERROR-BEHAVIOR>
+                      <SHORT-NAME>PedalFailureLogic</SHORT-NAME>
+                      <NAME></NAME>
+                      <FAILURE-LOGIC>Failure-FPOut&lt;=Failure-InternalFailure OR Failure-FPIn</FAILURE-LOGIC>
+                      <TYPE>HIP_HOPS</TYPE>
+                    </ERROR-BEHAVIOR>
+                  </ERROR-BEHAVIOR-DESCRIPTIONS>
+                  <EXTERNAL-FAULTS>
+                    <FAULT-IN-PORT>
+                      <SHORT-NAME>FPIn</SHORT-NAME>
+                      <TYPE-TREF TYPE="ENUMERATION">/EASTADLExtensionElements/DependabilityPackage/EM_Datatypes/ErrorType</TYPE-TREF>
+                    </FAULT-IN-PORT>
+                  </EXTERNAL-FAULTS>
+                  <FAILURES>
+                    <FAILURE-OUT-PORT>
+                      <SHORT-NAME>FPOut</SHORT-NAME>
+                      <TYPE-TREF TYPE="ENUMERATION">/EASTADLExtensionElements/DependabilityPackage/EM_Datatypes/ErrorType</TYPE-TREF>
+                    </FAILURE-OUT-PORT>
+                  </FAILURES>
+                  <INTERNAL-FAULTS>
+                    <INTERNAL-FAULT-PROTOTYPE>
+                      <SHORT-NAME>InternalFault</SHORT-NAME>
+                      <TYPE-TREF TYPE="ENUMERATION">/EASTADLExtensionElements/DependabilityPackage/EM_Datatypes/ErrorType</TYPE-TREF>
+                    </INTERNAL-FAULT-PROTOTYPE>
+                  </INTERNAL-FAULTS>
+                </ERROR-MODEL-TYPE>
+              </ERROR-MODEL-TYPES>
+            </DEPENDABILITY>
+          </ELEMENTS>
+        </EA-PACKAGE>
+      </SUB-PACKAGES>
+      <ELEMENTS>
+        <TIMING UUID="c17aaf45-ecd5-453e-bc20-eb9c9976db5e">
+          <SHORT-NAME>BBW_Timing</SHORT-NAME>
+          <DESCRIPTIONS>
+            <EVENT-FUNCTION UUID="66ac56b2-c888-4da9-9402-4ed06f17a548">
+              <SHORT-NAME>EventFunctionBrakeController</SHORT-NAME>
+              <FUNCTION-IREF>
+                <FUNCTION-PROTOTYPE-CONTEXT-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pGlobalBrakeController</FUNCTION-PROTOTYPE-CONTEXT-REF>
+                <FUNCTION-PROTOTYPE-TARGET-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pGlobalBrakeController</FUNCTION-PROTOTYPE-TARGET-REF>
+              </FUNCTION-IREF>
+            </EVENT-FUNCTION>
+            <EVENT-FUNCTION UUID="7f575518-067e-4722-9fd1-f7abedf68fa3">
+              <SHORT-NAME>EventFunctionPedalLDM</SHORT-NAME>
+              <FUNCTION-IREF>
+                <FUNCTION-PROTOTYPE-CONTEXT-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pBrakePedalLDM</FUNCTION-PROTOTYPE-CONTEXT-REF>
+                <FUNCTION-PROTOTYPE-TARGET-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pBrakePedalLDM</FUNCTION-PROTOTYPE-TARGET-REF>
+              </FUNCTION-IREF>
+            </EVENT-FUNCTION>
+            <EVENT-FUNCTION-FLOW-PORT UUID="02d3771e-d706-4588-bdfb-f55363ed0f39">
+              <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              <SHORT-NAME>EventPedalLDMIn</SHORT-NAME>
+              <NAME></NAME>
+              <PORT-IREF>
+                <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pBrakePedalLDM</FUNCTION-PROTOTYPE-REF>
+                <FUNCTION-FLOW-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/ABS_T/RequestedTorqueIn</FUNCTION-FLOW-PORT-REF>
+              </PORT-IREF>
+            </EVENT-FUNCTION-FLOW-PORT>
+            <EVENT-FUNCTION-FLOW-PORT UUID="2b0f6e59-268f-40c8-babd-95faf874200d">
+              <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              <SHORT-NAME>EventBrakeContrOut</SHORT-NAME>
+              <PORT-IREF>
+                <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                <FUNCTION-FLOW-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/BrakeTorqueFL</FUNCTION-FLOW-PORT-REF>
+              </PORT-IREF>
+            </EVENT-FUNCTION-FLOW-PORT>
+            <EVENT-CHAIN UUID="c740db86-b13e-4204-874b-f3740aaffd9a">
+              <SHORT-NAME>EC_PedalLDMtoBrCtrlOut</SHORT-NAME>
+              <STIMULUS-REF TYPE="EVENT-FUNCTION-FLOW-PORT">/EASTADLExtensionElements/BBW_Timing/EventPedalLDMIn</STIMULUS-REF>
+              <RESPONSE-REF TYPE="EVENT-FUNCTION-FLOW-PORT">/EASTADLExtensionElements/BBW_Timing/EventBrakeContrOut</RESPONSE-REF>
+            </EVENT-CHAIN>
+            <EVENT-CHAIN UUID="19bde60a-50eb-4603-b4ee-525a092ba330">
+              <SHORT-NAME>EC_WheelSpeedtoBrCtrlOut</SHORT-NAME>
+              <STIMULUS-REF TYPE="EVENT-FUNCTION-FLOW-PORT">/EASTADLExtensionElements/BBW_Timing/EventWheelSpeedFLIn</STIMULUS-REF>
+              <RESPONSE-REF TYPE="EVENT-FUNCTION-FLOW-PORT">/EASTADLExtensionElements/BBW_Timing/EventBrakeContrOut</RESPONSE-REF>
+            </EVENT-CHAIN>
+            <EVENT-FUNCTION-FLOW-PORT UUID="5a02fa11-9823-4dd2-aac5-c00d8c81fe23">
+              <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              <SHORT-NAME>EventWheelSpeedFLIn</SHORT-NAME>
+              <PORT-IREF>
+                <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pWheelSpeedSensor</FUNCTION-PROTOTYPE-REF>
+                <FUNCTION-FLOW-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/WheelSpeedSensor_FL_FDT/WheelSpeed_IN</FUNCTION-FLOW-PORT-REF>
+              </PORT-IREF>
+            </EVENT-FUNCTION-FLOW-PORT>
+            <EVENT-FUNCTION-FLOW-PORT UUID="2826d8a0-55ae-4391-ad4b-28684e0de8ef">
+              <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              <SHORT-NAME>EventBrakeContrIn</SHORT-NAME>
+              <PORT-IREF>
+                <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                <FUNCTION-FLOW-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/BrakeRequest</FUNCTION-FLOW-PORT-REF>
+              </PORT-IREF>
+            </EVENT-FUNCTION-FLOW-PORT>
+            <EVENT-CHAIN UUID="9e9341df-f797-4abc-8af8-4b4bed8ffaff">
+              <SHORT-NAME>EC_WheelSpeed4toBrCtrlIn</SHORT-NAME>
+              <STIMULUS-REF TYPE="EVENT-FUNCTION-FLOW-PORT">/EASTADLExtensionElements/BBW_Timing/EventWheelSpeedFLIn</STIMULUS-REF>
+              <RESPONSE-REF TYPE="EVENT-FUNCTION-FLOW-PORT">/EASTADLExtensionElements/BBW_Timing/EventBrakeContrIn</RESPONSE-REF>
+            </EVENT-CHAIN>
+            <EVENT-FUNCTION UUID="bc53b258-95f5-4190-b478-ae5b998d13cc">
+              <SHORT-NAME>EventDiag</SHORT-NAME>
+              <FUNCTION-IREF>
+                <FUNCTION-PROTOTYPE-CONTEXT-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pGlobalBrakeController</FUNCTION-PROTOTYPE-CONTEXT-REF>
+                <FUNCTION-PROTOTYPE-CONTEXT-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/GlobalBrakeController/BrakeBlending_pt</FUNCTION-PROTOTYPE-CONTEXT-REF>
+                <FUNCTION-PROTOTYPE-TARGET-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BrakeBlending_T/Diag_pt</FUNCTION-PROTOTYPE-TARGET-REF>
+              </FUNCTION-IREF>
+            </EVENT-FUNCTION>
+            <EVENT-FUNCTION-CLIENT-SERVER-PORT>
+              <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              <SHORT-NAME>DiagEvent</SHORT-NAME>
+              <NAME></NAME>
+              <EVENT-KIND>SENTREQUEST</EVENT-KIND>
+              <PORT-IREF>
+                <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/TopPackage/BBW_SystemModel/BBWDesignLevel/fda</FUNCTION-PROTOTYPE-REF>
+                <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/GlobalBrakeController/BrakeBlending_pt</FUNCTION-PROTOTYPE-REF>
+                <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BrakeBlending_T/Diag_pt</FUNCTION-PROTOTYPE-REF>
+                <FUNCTION-CLIENT-SERVER-PORT-REF TYPE="FUNCTION-CLIENT-SERVER-PORT">/DesignLevelElements/FCN/Diag_T/DiagRequest</FUNCTION-CLIENT-SERVER-PORT-REF>
+              </PORT-IREF>
+            </EVENT-FUNCTION-CLIENT-SERVER-PORT>
+          </DESCRIPTIONS>
+          <CONSTRAINTS>
+            <PERIODIC-CONSTRAINT UUID="f336e73a-f48c-4a5b-ad64-b265de463e8c">
+              <SHORT-NAME>TC_BrakeContrPer</SHORT-NAME>
+              <EVENT-REF TYPE="EVENT-FUNCTION">/EASTADLExtensionElements/BBW_Timing/EventFunctionBrakeController</EVENT-REF>
+              <JITTER>
+                <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              </JITTER>
+              <PERIOD>
+                <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              </PERIOD>
+              <MINIMUM>
+                <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              </MINIMUM>
+            </PERIODIC-CONSTRAINT>
+            <PERIODIC-CONSTRAINT UUID="11fae250-e63c-4226-aaa0-46ec70ec2af5">
+              <SHORT-NAME>TC_PedalLDMPer</SHORT-NAME>
+              <EVENT-REF TYPE="EVENT-FUNCTION">/EASTADLExtensionElements/BBW_Timing/EventFunctionPedalLDM</EVENT-REF>
+              <JITTER>
+                <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              </JITTER>
+              <PERIOD>
+                <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              </PERIOD>
+              <MINIMUM>
+                <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              </MINIMUM>
+            </PERIODIC-CONSTRAINT>
+            <EXECUTION-TIME-CONSTRAINT UUID="1be5f63d-1a3e-4a48-b412-8ccc3c202891">
+              <SHORT-NAME>TC_BrakeContrExec</SHORT-NAME>
+              <UPPER>
+                <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              </UPPER>
+              <START-REF TYPE="EVENT-FUNCTION-FLOW-PORT">/EASTADLExtensionElements/BBW_Timing/EventPedalLDMIn</START-REF>
+              <STOP-REF TYPE="EVENT-FUNCTION-FLOW-PORT">/EASTADLExtensionElements/BBW_Timing/EventBrakeContrOut</STOP-REF>
+            </EXECUTION-TIME-CONSTRAINT>
+            <EXECUTION-TIME-CONSTRAINT UUID="8be4330b-c243-4261-87e0-5693213ccd13">
+              <SHORT-NAME>TC_PedalLDMExec</SHORT-NAME>
+              <UPPER>
+                <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              </UPPER>
+              <START-REF TYPE="EVENT-FUNCTION-FLOW-PORT">/EASTADLExtensionElements/BBW_Timing/EventPedalLDMIn</START-REF>
+              <STOP-REF TYPE="EVENT-FUNCTION-FLOW-PORT">/EASTADLExtensionElements/BBW_Timing/EventBrakeContrOut</STOP-REF>
+            </EXECUTION-TIME-CONSTRAINT>
+            <REACTION-CONSTRAINT UUID="217e2054-53cb-417d-a418-cb3be79da5fb">
+              <SHORT-NAME>RC_PedalLDMtoBrCtrlOut</SHORT-NAME>
+              <MAXIMUM>
+                <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              </MAXIMUM>
+              <SCOPE-REF TYPE="EVENT-CHAIN">/EASTADLExtensionElements/BBW_Timing/EC_PedalLDMtoBrCtrlOut</SCOPE-REF>
+            </REACTION-CONSTRAINT>
+            <AGE-CONSTRAINT UUID="6737210e-90dd-4dd4-a469-5afa23347bdf">
+              <SHORT-NAME>AC_WheelSpeedtoBrCtrlOut</SHORT-NAME>
+              <MAXIMUM>
+                <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              </MAXIMUM>
+              <SCOPE-REF TYPE="EVENT-CHAIN">/EASTADLExtensionElements/BBW_Timing/EC_WheelSpeedtoBrCtrlOut</SCOPE-REF>
+            </AGE-CONSTRAINT>
+            <EXECUTION-TIME-CONSTRAINT UUID="e250a14e-0756-4362-ac51-11fd45f1a1fd">
+              <SHORT-NAME>ETC_ABS</SHORT-NAME>
+              <UPPER>
+                <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              </UPPER>
+              <START-REF TYPE="EVENT-FUNCTION-FLOW-PORT">/EASTADLExtensionElements/BBW_Timing/EventPedalLDMIn</START-REF>
+              <STOP-REF TYPE="EVENT-FUNCTION-FLOW-PORT">/EASTADLExtensionElements/BBW_Timing/EventBrakeContrOut</STOP-REF>
+            </EXECUTION-TIME-CONSTRAINT>
+            <PERIODIC-CONSTRAINT UUID="8b5b95cc-a505-4521-8959-828123e8c7eb">
+              <SHORT-NAME>PC_BlendDiag</SHORT-NAME>
+              <EVENT-REF TYPE="EVENT-FUNCTION">/EASTADLExtensionElements/BBW_Timing/EventDiag</EVENT-REF>
+              <JITTER>
+                <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              </JITTER>
+              <PERIOD>
+                <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              </PERIOD>
+              <MINIMUM>
+                <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyTimeDatatype</TYPE-TREF>
+              </MINIMUM>
+            </PERIODIC-CONSTRAINT>
+          </CONSTRAINTS>
+        </TIMING>
+        <VARIABILITY UUID="ea52f7f6-4279-4c39-aa30-926ae13994d0">
+          <SHORT-NAME>X_BBWVariability</SHORT-NAME>
+          <DECISION-MODELS>
+            <VEHICLE-LEVEL-BINDING UUID="a49fe24b-1c16-415e-9044-842bf4238900">
+              <SHORT-NAME>BBWVehicleLevelCfgDecisionModel</SHORT-NAME>
+              <ROOT-ENTRYS>
+                <CONFIGURATION-DECISION>
+                  <SHORT-NAME>config</SHORT-NAME>
+                  <IS-ACTIVE>true</IS-ACTIVE>
+                  <EFFECT></EFFECT>
+                  <IS-EQUIVALENCE>true</IS-EQUIVALENCE>
+                  <TARGET-REFS>
+                    <TARGET-REF TYPE="VEHICLE-FEATURE">/TopPackage/BBW_SystemModel/VehicleLevelBBW/TechnichalFeatureModelBBW/BBWVehicle/BrakeLights</TARGET-REF>
+                  </TARGET-REFS>
+                </CONFIGURATION-DECISION>
+              </ROOT-ENTRYS>
+            </VEHICLE-LEVEL-BINDING>
+          </DECISION-MODELS>
+        </VARIABILITY>
+      </ELEMENTS>
+    </EA-PACKAGE>
+    <EA-PACKAGE>
+      <SHORT-NAME>DataTypesPackage</SHORT-NAME>
+      <NAME></NAME>
+      <ELEMENTS>
+        <RANGEABLE-VALUE-TYPE UUID="ac61934c-8851-4742-acde-2f41e401febb">
+          <SHORT-NAME>AA_PercentType</SHORT-NAME>
+          <NAME></NAME>
+          <ACCURACY>1.0</ACCURACY>
+          <RESOLUTION>1.0</RESOLUTION>
+          <SIGNIFICANT-DIGITS>3</SIGNIFICANT-DIGITS>
+          <BASE-RANGEABLE-REF TYPE="EA-NUMERICAL">/DataTypesPackage/MyFloatDatatype</BASE-RANGEABLE-REF>
+        </RANGEABLE-VALUE-TYPE>
+        <RANGEABLE-VALUE-TYPE UUID="f59f6604-8816-4433-867e-7c78f35dc87e">
+          <SHORT-NAME>AA_TorqueType</SHORT-NAME>
+          <ACCURACY>1.0</ACCURACY>
+          <RESOLUTION>1.0</RESOLUTION>
+          <SIGNIFICANT-DIGITS>3</SIGNIFICANT-DIGITS>
+          <BASE-RANGEABLE-REF TYPE="EA-NUMERICAL">/DataTypesPackage/MyFloatDatatype</BASE-RANGEABLE-REF>
+        </RANGEABLE-VALUE-TYPE>
+        <RANGEABLE-VALUE-TYPE UUID="467ff16e-f377-4360-b534-f14af90da8a4">
+          <SHORT-NAME>AA_VehicleSpeedType</SHORT-NAME>
+          <NAME></NAME>
+          <ACCURACY>1.0</ACCURACY>
+          <RESOLUTION>1.0</RESOLUTION>
+          <SIGNIFICANT-DIGITS>3</SIGNIFICANT-DIGITS>
+          <BASE-RANGEABLE-REF TYPE="EA-NUMERICAL">/DataTypesPackage/MyFloatDatatype</BASE-RANGEABLE-REF>
+        </RANGEABLE-VALUE-TYPE>
+        <RANGEABLE-VALUE-TYPE UUID="289bcf35-cf51-4353-8c80-458c0e097c91">
+          <SHORT-NAME>AA_WheelSpeedType</SHORT-NAME>
+          <ACCURACY>1.0</ACCURACY>
+          <RESOLUTION>1.0</RESOLUTION>
+          <SIGNIFICANT-DIGITS>3</SIGNIFICANT-DIGITS>
+          <BASE-RANGEABLE-REF TYPE="EA-NUMERICAL">/DataTypesPackage/MyFloatDatatype</BASE-RANGEABLE-REF>
+        </RANGEABLE-VALUE-TYPE>
+        <EA-NUMERICAL UUID="7767d152-b6f0-411d-1">
+          <SHORT-NAME>MyFloatDatatype</SHORT-NAME>
+          <UNIT-REF TYPE="UNIT">/DataTypesPackage/MyTimeUnit</UNIT-REF>
+        </EA-NUMERICAL>
+        <EA-NUMERICAL UUID="7767d152-b6f0-411d-2">
+          <SHORT-NAME>MyTimeDatatype</SHORT-NAME>
+          <UNIT-REF TYPE="UNIT">/DataTypesPackage/MyTimeUnit</UNIT-REF>
+        </EA-NUMERICAL>
+        <QUANTITY UUID="7767d152-b6f0-411d-4">
+          <SHORT-NAME>MyTimeQuantity</SHORT-NAME>
+          <AMOUNT-OF-SUBSTANCE-EXP>0</AMOUNT-OF-SUBSTANCE-EXP>
+          <ELECTRIC-CURRENT-EXP>0</ELECTRIC-CURRENT-EXP>
+          <LENGTH-EXP>0</LENGTH-EXP>
+          <LUMINOUS-INTENSITY-EXP>0</LUMINOUS-INTENSITY-EXP>
+          <MASS-EXP>0</MASS-EXP>
+          <THERMODYNAMIC-TEMPERATURE-EXP>0</THERMODYNAMIC-TEMPERATURE-EXP>
+          <TIME-EXP>1</TIME-EXP>
+        </QUANTITY>
+        <UNIT UUID="7767d152-b6f0-411d-3">
+          <SHORT-NAME>MyTimeUnit</SHORT-NAME>
+          <FACTOR>1.0</FACTOR>
+          <SYMBOL>ms</SYMBOL>
+          <OFFSET>0.0</OFFSET>
+          <QUANTITY-REF TYPE="QUANTITY">/DataTypesPackage/MyTimeQuantity</QUANTITY-REF>
+        </UNIT>
+        <RANGEABLE-VALUE-TYPE>
+          <SHORT-NAME>AA_Voltage</SHORT-NAME>
+          <ACCURACY>0.01</ACCURACY>
+          <RESOLUTION>0.01</RESOLUTION>
+          <SIGNIFICANT-DIGITS>3</SIGNIFICANT-DIGITS>
+          <BASE-RANGEABLE-REF TYPE="EA-NUMERICAL">/DataTypesPackage/MyFloatDatatype</BASE-RANGEABLE-REF>
+        </RANGEABLE-VALUE-TYPE>
+        <RANGEABLE-VALUE-TYPE>
+          <SHORT-NAME>AA_Current</SHORT-NAME>
+          <ACCURACY>0.01</ACCURACY>
+          <RESOLUTION>0.01</RESOLUTION>
+          <SIGNIFICANT-DIGITS>3</SIGNIFICANT-DIGITS>
+          <BASE-RANGEABLE-REF TYPE="EA-NUMERICAL">/DataTypesPackage/MyFloatDatatype</BASE-RANGEABLE-REF>
+        </RANGEABLE-VALUE-TYPE>
+      </ELEMENTS>
+    </EA-PACKAGE>
+    <EA-PACKAGE UUID="01">
+      <SHORT-NAME>TopPackage</SHORT-NAME>
+      <NAME>TopPackage</NAME>
+      <ELEMENTS>
+        <SYSTEM-MODEL UUID="52b3e504-6142-4840-a4d9-0fef6b5cd038">
+          <SHORT-NAME>BBW_SystemModel</SHORT-NAME>
+          <VEHICLE-LEVEL UUID="ab93d419-aa81-4b4b-ad44-a4ebca73e0ea">
+            <SHORT-NAME>VehicleLevelBBW</SHORT-NAME>
+            <TECHNICAL-FEATURE-MODELS>
+              <FEATURE-MODEL UUID="5899c394-d949-4f33-9217-3c70047fc056">
+                <SHORT-NAME>TechnichalFeatureModelBBW</SHORT-NAME>
+                <ROOT-FEATURES>
+                  <VEHICLE-FEATURE UUID="f751a951-0901-4433-8a98-1ff43db3e95c">
+                    <SHORT-NAME>BBWVehicle</SHORT-NAME>
+                    <CARDINALITY>1</CARDINALITY>
+                    <ACTUAL-BINDING-TIME>
+                      <SHORT-NAME>t1</SHORT-NAME>
+                      <KIND>LINKTIME</KIND>
+                    </ACTUAL-BINDING-TIME>
+                    <FEATURE-PARAMETER-REF TYPE="EA-NUMERICAL">/DataTypesPackage/MyFloatDatatype</FEATURE-PARAMETER-REF>
+                    <CHILD-NODES>
+                      <VEHICLE-FEATURE UUID="4e1c09da-7c33-472e-98c5-13b46c0a5ceb">
+                        <SHORT-NAME>BaseBrake</SHORT-NAME>
+                        <CARDINALITY>1</CARDINALITY>
+                        <ACTUAL-BINDING-TIME>
+                          <SHORT-NAME>t1</SHORT-NAME>
+                          <KIND>LINKTIME</KIND>
+                        </ACTUAL-BINDING-TIME>
+                        <IS-CUSTOMER-VISIBLE>true</IS-CUSTOMER-VISIBLE>
+                        <IS-DESIGN-VARIABILITY-RATIONALE>false</IS-DESIGN-VARIABILITY-RATIONALE>
+                        <IS-REMOVED>false</IS-REMOVED>
+                      </VEHICLE-FEATURE>
+                      <VEHICLE-FEATURE UUID="fb1ebe24-701b-49b6-881c-1bd4c4232ad9">
+                        <SHORT-NAME>BrakeLights</SHORT-NAME>
+                        <CARDINALITY>1</CARDINALITY>
+                        <ACTUAL-BINDING-TIME>
+                          <SHORT-NAME>t1</SHORT-NAME>
+                          <KIND>LINKTIME</KIND>
+                        </ACTUAL-BINDING-TIME>
+                        <IS-CUSTOMER-VISIBLE>true</IS-CUSTOMER-VISIBLE>
+                        <IS-DESIGN-VARIABILITY-RATIONALE>false</IS-DESIGN-VARIABILITY-RATIONALE>
+                        <IS-REMOVED>false</IS-REMOVED>
+                      </VEHICLE-FEATURE>
+                    </CHILD-NODES>
+                    <IS-CUSTOMER-VISIBLE>true</IS-CUSTOMER-VISIBLE>
+                    <IS-DESIGN-VARIABILITY-RATIONALE>false</IS-DESIGN-VARIABILITY-RATIONALE>
+                    <IS-REMOVED>false</IS-REMOVED>
+                  </VEHICLE-FEATURE>
+                </ROOT-FEATURES>
+              </FEATURE-MODEL>
+            </TECHNICAL-FEATURE-MODELS>
+          </VEHICLE-LEVEL>
+          <ANALYSIS-LEVEL UUID="fbdcd861-8146-466a-aba9-960c2c8abfc7">
+            <SHORT-NAME>AnalysisLevel</SHORT-NAME>
+            <NAME></NAME>
+            <OWNED-RELATIONSHIPS>
+              <REALIZATION>
+                <SHORT-NAME>BaseBrakeRealizations</SHORT-NAME>
+                <REALIZED-IREFS>
+                  <REALIZED-IREF>
+                    <IDENTIFIABLE-TARGET-REF TYPE="VEHICLE-FEATURE">/TopPackage/BBW_SystemModel/VehicleLevelBBW/TechnichalFeatureModelBBW/BBWVehicle/BaseBrake</IDENTIFIABLE-TARGET-REF>
+                  </REALIZED-IREF>
+                </REALIZED-IREFS>
+                <REALIZED-BY-IREFS>
+                  <REALIZED-BY-IREF>
+                    <IDENTIFIABLE-CONTEXT-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/TopPackage/BBW_SystemModel/AnalysisLevel/faa</IDENTIFIABLE-CONTEXT-REF>
+                    <IDENTIFIABLE-TARGET-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pBrakeTorqueMap</IDENTIFIABLE-TARGET-REF>
+                  </REALIZED-BY-IREF>
+                  <REALIZED-BY-IREF>
+                    <IDENTIFIABLE-CONTEXT-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/TopPackage/BBW_SystemModel/AnalysisLevel/faa</IDENTIFIABLE-CONTEXT-REF>
+                    <IDENTIFIABLE-TARGET-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pBrakeActuator_FL</IDENTIFIABLE-TARGET-REF>
+                  </REALIZED-BY-IREF>
+                  <REALIZED-BY-IREF>
+                    <IDENTIFIABLE-CONTEXT-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/TopPackage/BBW_SystemModel/AnalysisLevel/faa</IDENTIFIABLE-CONTEXT-REF>
+                    <IDENTIFIABLE-TARGET-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pBrakePedalSensor</IDENTIFIABLE-TARGET-REF>
+                  </REALIZED-BY-IREF>
+                </REALIZED-BY-IREFS>
+              </REALIZATION>
+            </OWNED-RELATIONSHIPS>
+            <FUNCTIONAL-ANALYSIS-ARCHITECTURE UUID="5e076a90-832d-4e52-88f1-18928722f945">
+              <SHORT-NAME>faa</SHORT-NAME>
+              <TYPE-TREF TYPE="ANALYSIS-FUNCTION-TYPE">/AnalysisLevelElements/FAA_T</TYPE-TREF>
+            </FUNCTIONAL-ANALYSIS-ARCHITECTURE>
+          </ANALYSIS-LEVEL>
+          <DESIGN-LEVEL UUID="20889369-37ea-45e6-8e06-14c32e2359f7">
+            <SHORT-NAME>BBWDesignLevel</SHORT-NAME>
+            <ALLOCATIONS>
+              <ALLOCATION UUID="b8584a09-b069-415a-94c5-a43935f7a6f6">
+                <SHORT-NAME>BBW_Allocations</SHORT-NAME>
+                <FUNCTION-ALLOCATIONS>
+                  <FUNCTION-ALLOCATION UUID="518a2859-dc85-4d06-aad5-133b5fa2f92d">
+                    <SHORT-NAME>BrakeControllertoBrakeNode</SHORT-NAME>
+                    <ALLOCATED-ELEMENT-IREF>
+                      <ALLOCATEABLE-ELEMENT-CONTEXT-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/TopPackage/BBW_SystemModel/BBWDesignLevel/fda</ALLOCATEABLE-ELEMENT-CONTEXT-REF>
+                      <ALLOCATEABLE-ELEMENT-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pGlobalBrakeController</ALLOCATEABLE-ELEMENT-REF>
+                    </ALLOCATED-ELEMENT-IREF>
+                    <TARGET-IREF>
+                      <ALLOCATION-TARGET-CONTEXT-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/TopPackage/BBW_SystemModel/BBWDesignLevel/hda</ALLOCATION-TARGET-CONTEXT-REF>
+                      <ALLOCATION-TARGET-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/DesignLevelElements/HW/HDA_T/BrakeECU</ALLOCATION-TARGET-REF>
+                    </TARGET-IREF>
+                  </FUNCTION-ALLOCATION>
+                  <FUNCTION-ALLOCATION UUID="cf487047-6408-4a07-a567-c7b0dee3964f">
+                    <SHORT-NAME>ABSControllertoWheelNodeFL</SHORT-NAME>
+                    <ALLOCATED-ELEMENT-IREF>
+                      <ALLOCATEABLE-ELEMENT-CONTEXT-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/TopPackage/BBW_SystemModel/BBWDesignLevel/fda</ALLOCATEABLE-ELEMENT-CONTEXT-REF>
+                      <ALLOCATEABLE-ELEMENT-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/ABS_FL_Pt</ALLOCATEABLE-ELEMENT-REF>
+                    </ALLOCATED-ELEMENT-IREF>
+                    <TARGET-IREF>
+                      <ALLOCATION-TARGET-CONTEXT-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/TopPackage/BBW_SystemModel/BBWDesignLevel/hda</ALLOCATION-TARGET-CONTEXT-REF>
+                      <ALLOCATION-TARGET-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/DesignLevelElements/HW/HDA_T/BrakeECU</ALLOCATION-TARGET-REF>
+                    </TARGET-IREF>
+                  </FUNCTION-ALLOCATION>
+                  <FUNCTION-ALLOCATION UUID="9856a4d3-1287-41d9-943a-b407a9864415">
+                    <SHORT-NAME>ABSControllertoWheelNodeFR</SHORT-NAME>
+                    <ALLOCATED-ELEMENT-IREF>
+                      <ALLOCATEABLE-ELEMENT-CONTEXT-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/TopPackage/BBW_SystemModel/BBWDesignLevel/fda</ALLOCATEABLE-ELEMENT-CONTEXT-REF>
+                      <ALLOCATEABLE-ELEMENT-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/ABS_FL_Pt</ALLOCATEABLE-ELEMENT-REF>
+                    </ALLOCATED-ELEMENT-IREF>
+                    <TARGET-IREF>
+                      <ALLOCATION-TARGET-CONTEXT-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/TopPackage/BBW_SystemModel/BBWDesignLevel/hda</ALLOCATION-TARGET-CONTEXT-REF>
+                      <ALLOCATION-TARGET-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/DesignLevelElements/HW/HDA_T/BrakeECU</ALLOCATION-TARGET-REF>
+                    </TARGET-IREF>
+                  </FUNCTION-ALLOCATION>
+                  <FUNCTION-ALLOCATION UUID="5bb26b55-87f8-470e-8d24-dae53f4468b1">
+                    <SHORT-NAME>PedalLDMtoBrakeNode</SHORT-NAME>
+                    <ALLOCATED-ELEMENT-IREF>
+                      <ALLOCATEABLE-ELEMENT-CONTEXT-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/TopPackage/BBW_SystemModel/BBWDesignLevel/fda</ALLOCATEABLE-ELEMENT-CONTEXT-REF>
+                      <ALLOCATEABLE-ELEMENT-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pBrakePedalLDM</ALLOCATEABLE-ELEMENT-REF>
+                    </ALLOCATED-ELEMENT-IREF>
+                    <TARGET-IREF>
+                      <ALLOCATION-TARGET-CONTEXT-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/TopPackage/BBW_SystemModel/BBWDesignLevel/hda</ALLOCATION-TARGET-CONTEXT-REF>
+                      <ALLOCATION-TARGET-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/DesignLevelElements/HW/HDA_T/BrakeECU</ALLOCATION-TARGET-REF>
+                    </TARGET-IREF>
+                  </FUNCTION-ALLOCATION>
+                </FUNCTION-ALLOCATIONS>
+              </ALLOCATION>
+            </ALLOCATIONS>
+            <FUNCTIONAL-DESIGN-ARCHITECTURE UUID="903f8c01-a259-48ba-946b-45a74bbf71d4">
+              <SHORT-NAME>fda</SHORT-NAME>
+              <TYPE-TREF TYPE="DESIGN-FUNCTION-TYPE">/DesignLevelElements/FCN/BBW_FDA</TYPE-TREF>
+            </FUNCTIONAL-DESIGN-ARCHITECTURE>
+            <HARDWARE-DESIGN-ARCHITECTURE UUID="a55f3b11-b891-499d-8a0e-708e2ab8fb84">
+              <SHORT-NAME>hda</SHORT-NAME>
+              <TYPE-TREF TYPE="HARDWARE-COMPONENT-TYPE">/DesignLevelElements/HW/HDA_T</TYPE-TREF>
+            </HARDWARE-DESIGN-ARCHITECTURE>
+          </DESIGN-LEVEL>
+        </SYSTEM-MODEL>
+      </ELEMENTS>
+    </EA-PACKAGE>
+    <EA-PACKAGE>
+      <SHORT-NAME>AnalysisLevelElements</SHORT-NAME>
+      <NAME></NAME>
+      <ELEMENTS>
+        <ANALYSIS-FUNCTION-TYPE UUID="aea63ffe-2df4-4799-8672-b3cc5bcd107f">
+          <SHORT-NAME>ABS_T</SHORT-NAME>
+          <IS-ELEMENTARY>true</IS-ELEMENTARY>
+          <PORTS>
+            <FUNCTION-FLOW-PORT UUID="d3bae20b-37d1-4c62-aff7-1ab505f00290">
+              <SHORT-NAME>ReferenceTorqueIn</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT UUID="e2da4b02-1133-4faf-93f5-27204b3264ab">
+              <SHORT-NAME>ComputedTorqueOut</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT UUID="08afe83a-80f1-4fc6-b496-dd3d5f9d915b">
+              <SHORT-NAME>VehicleSpeedIn</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_VehicleSpeedType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT UUID="f34b4bed-a1d2-4c41-aa7e-62d1649cddb7">
+              <SHORT-NAME>WheelSpeedIn</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_WheelSpeedType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+          </PORTS>
+        </ANALYSIS-FUNCTION-TYPE>
+        <ANALYSIS-FUNCTION-TYPE UUID="f8edfaa4-cb38-49d1-8f4c-e8a741259f0e">
+          <SHORT-NAME>GlobalBrakeController_T</SHORT-NAME>
+          <IS-ELEMENTARY>true</IS-ELEMENTARY>
+          <PORTS>
+            <FUNCTION-FLOW-PORT UUID="029e6e94-0aed-4318-8acb-d7373c5024ef">
+              <SHORT-NAME>ReferenceTorqueFLOut</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT UUID="f7e548a6-8dd1-4bd4-8bcd-72692f397def">
+              <SHORT-NAME>DriverRequestTorqueIn</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT UUID="029e6e94-0aed-4318-8acb-d7373c5024ef">
+              <SHORT-NAME>ReferenceTorqueFROut</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT UUID="029e6e94-0aed-4318-8acb-d7373c5024ef">
+              <SHORT-NAME>ReferenceTorqueRLOut</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT UUID="029e6e94-0aed-4318-8acb-d7373c5024ef">
+              <SHORT-NAME>ReferenceTorqueRROut</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>motorTorqueRef</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>availableMotorTorque</SHORT-NAME>
+              <NAME></NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+          </PORTS>
+        </ANALYSIS-FUNCTION-TYPE>
+        <ANALYSIS-FUNCTION-TYPE UUID="353ce5bd-a597-4241-9e97-62639acdbf89">
+          <SHORT-NAME>BrakeTorqueMap_T</SHORT-NAME>
+          <IS-ELEMENTARY>true</IS-ELEMENTARY>
+          <PORTS>
+            <FUNCTION-FLOW-PORT UUID="bdca4497-2bed-4d62-ab3f-bedfa6847832">
+              <SHORT-NAME>BrakePedalPosition</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_PercentType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT UUID="eb7588f8-86b3-4af2-84f6-336b99626bd4">
+              <SHORT-NAME>DriverRequestedBrakeTorque</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+          </PORTS>
+        </ANALYSIS-FUNCTION-TYPE>
+        <ANALYSIS-FUNCTION-TYPE UUID="6e9f6c48-b208-49f6-8774-8c2085263f6f">
+          <SHORT-NAME>FAA_T</SHORT-NAME>
+          <IS-ELEMENTARY>false</IS-ELEMENTARY>
+          <CONNECTORS>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>WheelSensorFL_GlobalCTRL</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pWheelSpeedSensor_FL</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/WheelSpeedSensor_FDT/WheelSpeed_OUT</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/WheelSpeed_FLIn</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>WheelSensorFR_GlobalCTRL</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pWheelSpeedSensor_FR</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/WheelSpeedSensor_FDT/WheelSpeed_OUT</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/WheelSpeed_FRIn</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>WheelSensorRL_GlobalCTRL</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pWheelSpeedSensor_RL</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/WheelSpeedSensor_FDT/WheelSpeed_OUT</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/WheelSpeed_RLIn</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>WheelSensorRR_GlobalCTRL</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pWheelSpeedSensor_RR</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/WheelSpeedSensor_FDT/WheelSpeed_OUT</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/WheelSpeed_RRIn</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>BrakeCtrlFL_ABSFL</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/GlobalBrakeController_T/ReferenceTorqueFLOut</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pABS_FL</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/ABS_T/ReferenceTorqueIn</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>BrakeCtrlFR_ABSFR</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/GlobalBrakeController_T/ReferenceTorqueFROut</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pABS_FR</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/ABS_T/ReferenceTorqueIn</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>BrakeCtrlRL_ABSRL</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/GlobalBrakeController_T/ReferenceTorqueRLOut</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pABS_RL</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/ABS_T/ReferenceTorqueIn</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>BrakeCtrlRR_ABSRR</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/GlobalBrakeController_T/ReferenceTorqueRROut</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pABS_RR</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/ABS_T/ReferenceTorqueIn</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>ABSFL_ActuatorFL</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pABS_FL</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/ABS_T/ComputedTorqueOut</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pBrakeActuator_FL</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/BrakeActuator_FDT/BrakeTorque_IN</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>ABSFR_ActuatorFR</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pABS_FR</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/ABS_T/ComputedTorqueOut</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pBrakeActuator_FR</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/BrakeActuator_FDT/BrakeTorque_IN</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>ABSRL_ActuatorRL</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pABS_RL</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/ABS_T/ComputedTorqueOut</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pBrakeActuator_RL</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/BrakeActuator_FDT/BrakeTorque_IN</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>ABSRR_ActuatorRR</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pABS_RR</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/ABS_T/ComputedTorqueOut</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pBrakeActuator_RR</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/BrakeActuator_FDT/BrakeTorque_IN</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>WheelSensorFL_ABSFL</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pWheelSpeedSensor_FL</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/WheelSpeedSensor_FDT/WheelSpeed_OUT</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pABS_FL</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/ABS_T/WheelSpeedIn</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>WheelSensorRR_ABSRR</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pWheelSpeedSensor_RR</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/WheelSpeedSensor_FDT/WheelSpeed_OUT</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pABS_RR</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/ABS_T/WheelSpeedIn</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>WheelSensorFR_ABSFR</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pWheelSpeedSensor_FR</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/WheelSpeedSensor_FDT/WheelSpeed_OUT</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pABS_FR</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/ABS_T/WheelSpeedIn</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>WheelSensorRL_ABSRL</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pWheelSpeedSensor_RL</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/WheelSpeedSensor_FDT/WheelSpeed_OUT</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pABS_RL</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/ABS_T/WheelSpeedIn</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR UUID="">
+              <SHORT-NAME>BrakeCtrlRef_PowerElCtrl</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/GlobalBrakeController_T/motorTorqueRef</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pPowerElCtrl</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/PowerElectronicControl/motorTorqueRef</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>AvailMotorBrakeCtrl_PowerElCtrl</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/GlobalBrakeController_T/availableMotorTorque</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pPowerElCtrl</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/PowerElectronicControl/availableMotorTorque</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>sencedLoadCurrent</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pPowerElCtrl</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/PowerElectronicControl/sensedLoadCurrent</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pLoadCurrentSen</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/MotorLoadCurrentSensor/sencedLoadCurrent</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>powerConvCommand</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pPowerElCtrl</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/PowerElectronicControl/powerConvCommand</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pPowerConvAct</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/MotorPowerConverter/powerConvCommand</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>batteryStatus</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pPowerElCtrl</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/PowerElectronicControl/batteryStatus</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pBatteryObserver</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/BatteryObserver/capacitorBatteryStatus</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>sensedBatteryVoltage</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pBatteryObserver</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/BatteryObserver/sensedButtertVoltage</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pBatteryVoltageSensor</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/BatteryVoltageSensor/sensedVoltage</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+            <FUNCTION-CONNECTOR>
+              <SHORT-NAME>sensedBatteryDoD</SHORT-NAME>
+              <PORT-IREFS>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pBatteryObserver</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/BatteryObserver/sencedBatteryDoD</FUNCTION-PORT-REF>
+                </PORT-IREF>
+                <PORT-IREF>
+                  <FUNCTION-PROTOTYPE-REF TYPE="ANALYSIS-FUNCTION-PROTOTYPE">/AnalysisLevelElements/FAA_T/pBatteryDoDSensor</FUNCTION-PROTOTYPE-REF>
+                  <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/AnalysisLevelElements/BatteryDoDSensor/sensedBatteryDoD</FUNCTION-PORT-REF>
+                </PORT-IREF>
+              </PORT-IREFS>
+            </FUNCTION-CONNECTOR>
+          </CONNECTORS>
+          <PARTS>
+            <ANALYSIS-FUNCTION-PROTOTYPE UUID="8a430e46-f5e5-457d-b780-8ce51da0fec3">
+              <SHORT-NAME>pABS_FL</SHORT-NAME>
+              <TYPE-TREF TYPE="ANALYSIS-FUNCTION-TYPE">/AnalysisLevelElements/ABS_T</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE UUID="4f5a674b-e89d-4cb7-b05d-fe36c4748385">
+              <SHORT-NAME>pBrakeActuator_FL</SHORT-NAME>
+              <TYPE-TREF TYPE="FUNCTIONAL-DEVICE">/AnalysisLevelElements/BrakeActuator_FDT</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE UUID="207c1ec4-e16f-4ab1-878c-5af796347c99">
+              <SHORT-NAME>pGlobalBrakeController</SHORT-NAME>
+              <TYPE-TREF TYPE="ANALYSIS-FUNCTION-TYPE">/AnalysisLevelElements/GlobalBrakeController_T</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE UUID="233bd4d2-cbe8-4d50-af8f-4ea76dc9f82b">
+              <SHORT-NAME>pBrakePedalSensor</SHORT-NAME>
+              <TYPE-TREF TYPE="FUNCTIONAL-DEVICE">/AnalysisLevelElements/BrakePedalSensor_FDT</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE UUID="ffe830e2-a723-480e-8271-60e8a462d37a">
+              <SHORT-NAME>pWheelSpeedSensor_FL</SHORT-NAME>
+              <TYPE-TREF TYPE="FUNCTIONAL-DEVICE">/AnalysisLevelElements/WheelSpeedSensor_FDT</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE UUID="c956d876-fbb5-4e39-889d-badd437c928e">
+              <SHORT-NAME>pBrakeTorqueMap</SHORT-NAME>
+              <TYPE-TREF TYPE="ANALYSIS-FUNCTION-TYPE">/AnalysisLevelElements/BrakeTorqueMap_T</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE>
+              <SHORT-NAME>pVehSpeedEstimator</SHORT-NAME>
+              <TYPE-TREF TYPE="ANALYSIS-FUNCTION-TYPE">/AnalysisLevelElements/VehSpeedEstimator</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE UUID="ffe830e2-a723-480e-8271-60e8a462d37a">
+              <SHORT-NAME>pWheelSpeedSensor_FR</SHORT-NAME>
+              <TYPE-TREF TYPE="FUNCTIONAL-DEVICE">/AnalysisLevelElements/WheelSpeedSensor_FDT</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE UUID="ffe830e2-a723-480e-8271-60e8a462d37a">
+              <SHORT-NAME>pWheelSpeedSensor_RL</SHORT-NAME>
+              <TYPE-TREF TYPE="FUNCTIONAL-DEVICE">/AnalysisLevelElements/WheelSpeedSensor_FDT</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE UUID="ffe830e2-a723-480e-8271-60e8a462d37a">
+              <SHORT-NAME>pWheelSpeedSensor_RR</SHORT-NAME>
+              <TYPE-TREF TYPE="FUNCTIONAL-DEVICE">/AnalysisLevelElements/WheelSpeedSensor_FDT</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE UUID="8a430e46-f5e5-457d-b780-8ce51da0fec3">
+              <SHORT-NAME>pABS_FR</SHORT-NAME>
+              <TYPE-TREF TYPE="ANALYSIS-FUNCTION-TYPE">/AnalysisLevelElements/ABS_T</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE UUID="8a430e46-f5e5-457d-b780-8ce51da0fec3">
+              <SHORT-NAME>pABS_RL</SHORT-NAME>
+              <TYPE-TREF TYPE="ANALYSIS-FUNCTION-TYPE">/AnalysisLevelElements/ABS_T</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE UUID="8a430e46-f5e5-457d-b780-8ce51da0fec3">
+              <SHORT-NAME>pABS_RR</SHORT-NAME>
+              <TYPE-TREF TYPE="ANALYSIS-FUNCTION-TYPE">/AnalysisLevelElements/ABS_T</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE UUID="4f5a674b-e89d-4cb7-b05d-fe36c4748385">
+              <SHORT-NAME>pBrakeActuator_FR</SHORT-NAME>
+              <TYPE-TREF TYPE="FUNCTIONAL-DEVICE">/AnalysisLevelElements/BrakeActuator_FDT</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE UUID="4f5a674b-e89d-4cb7-b05d-fe36c4748385">
+              <SHORT-NAME>pBrakeActuator_RL</SHORT-NAME>
+              <TYPE-TREF TYPE="FUNCTIONAL-DEVICE">/AnalysisLevelElements/BrakeActuator_FDT</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE UUID="4f5a674b-e89d-4cb7-b05d-fe36c4748385">
+              <SHORT-NAME>pBrakeActuator_RR</SHORT-NAME>
+              <TYPE-TREF TYPE="FUNCTIONAL-DEVICE">/AnalysisLevelElements/BrakeActuator_FDT</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE>
+              <SHORT-NAME>pPowerElCtrl</SHORT-NAME>
+              <TYPE-TREF TYPE="ANALYSIS-FUNCTION-TYPE">/AnalysisLevelElements/PowerElectronicControl</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE>
+              <SHORT-NAME>pLoadCurrentSen</SHORT-NAME>
+              <TYPE-TREF TYPE="FUNCTIONAL-DEVICE">/AnalysisLevelElements/MotorLoadCurrentSensor</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE UUID="">
+              <SHORT-NAME>pPowerConvAct</SHORT-NAME>
+              <TYPE-TREF TYPE="ANALYSIS-FUNCTION-TYPE">/AnalysisLevelElements/MotorPowerConverter</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE>
+              <SHORT-NAME>pBatteryObserver</SHORT-NAME>
+              <TYPE-TREF TYPE="ANALYSIS-FUNCTION-TYPE">/AnalysisLevelElements/BatteryObserver</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE>
+              <SHORT-NAME>pBatteryVoltageSensor</SHORT-NAME>
+              <TYPE-TREF TYPE="FUNCTIONAL-DEVICE">/AnalysisLevelElements/BatteryVoltageSensor</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+            <ANALYSIS-FUNCTION-PROTOTYPE>
+              <SHORT-NAME>pBatteryDoDSensor</SHORT-NAME>
+              <TYPE-TREF TYPE="FUNCTIONAL-DEVICE">/AnalysisLevelElements/BatteryDoDSensor</TYPE-TREF>
+            </ANALYSIS-FUNCTION-PROTOTYPE>
+          </PARTS>
+        </ANALYSIS-FUNCTION-TYPE>
+        <FUNCTIONAL-DEVICE UUID="141f4f9d-00fe-4e0d-9b44-b235d7aada32">
+          <SHORT-NAME>WheelSpeedSensor_FDT</SHORT-NAME>
+          <IS-ELEMENTARY>true</IS-ELEMENTARY>
+          <PORTS>
+            <FUNCTION-FLOW-PORT UUID="7314412a-c2c2-4e3d-bdc4-356ea867e08b">
+              <SHORT-NAME>WheelSpeed_OUT</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_WheelSpeedType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT UUID="f770433b-837f-4d27-8945-a627d6238936">
+              <SHORT-NAME>WheelSpeed_IN</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_WheelSpeedType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+          </PORTS>
+        </FUNCTIONAL-DEVICE>
+        <FUNCTIONAL-DEVICE UUID="107128c1-ada0-476f-a082-e6b98f8cd872">
+          <SHORT-NAME>BrakeActuator_FDT</SHORT-NAME>
+          <IS-ELEMENTARY>true</IS-ELEMENTARY>
+          <PORTS>
+            <FUNCTION-FLOW-PORT UUID="9bed9962-b2cb-49d8-b036-d3e5aebd886b">
+              <SHORT-NAME>BrakeTorque_OUT</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT UUID="f0982030-499a-4db2-8d75-9dc707fef3a2">
+              <SHORT-NAME>BrakeTorque_IN</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+          </PORTS>
+        </FUNCTIONAL-DEVICE>
+        <FUNCTIONAL-DEVICE UUID="e04d5a72-8f7e-4a63-abe5-8306025e5f5e">
+          <SHORT-NAME>BrakePedalSensor_FDT</SHORT-NAME>
+          <IS-ELEMENTARY>true</IS-ELEMENTARY>
+          <PORTS>
+            <FUNCTION-FLOW-PORT UUID="43d1bd4a-4d0a-4666-a4d6-943989aeb13e">
+              <SHORT-NAME>BrakePedalPosition_IN</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_PercentType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT UUID="6083d226-36f8-42e4-8cc1-c2c9a4ee0960">
+              <SHORT-NAME>BrakePedalPosition_OUT</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_PercentType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+          </PORTS>
+        </FUNCTIONAL-DEVICE>
+        <ANALYSIS-FUNCTION-TYPE>
+          <SHORT-NAME>VehSpeedEstimator</SHORT-NAME>
+          <IS-ELEMENTARY>true</IS-ELEMENTARY>
+          <PORTS>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>VehicleSpeedEstOut</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_VehicleSpeedType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>rrWhlSpd</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_WheelSpeedType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>rlWhlSpd</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_WheelSpeedType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>frWhlSpd</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_WheelSpeedType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>flWhlSpd</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_WheelSpeedType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+          </PORTS>
+        </ANALYSIS-FUNCTION-TYPE>
+        <ANALYSIS-FUNCTION-TYPE>
+          <SHORT-NAME>PowerElectronicControl</SHORT-NAME>
+          <IS-ELEMENTARY>true</IS-ELEMENTARY>
+          <PORTS>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>availableMotorTorque</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>motorTorqueRef</SHORT-NAME>
+              <NAME></NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>sensedLoadCurrent</SHORT-NAME>
+              <NAME></NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>powerConvCommand</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>batteryStatus</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_PercentType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+          </PORTS>
+        </ANALYSIS-FUNCTION-TYPE>
+        <ANALYSIS-FUNCTION-TYPE>
+          <SHORT-NAME>MotorPowerConverter</SHORT-NAME>
+          <IS-ELEMENTARY>false</IS-ELEMENTARY>
+          <PORTS>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>pWMOut</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyFloatDatatype</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT UUID="">
+              <SHORT-NAME>powerConvCommand</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyFloatDatatype</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+          </PORTS>
+        </ANALYSIS-FUNCTION-TYPE>
+        <ANALYSIS-FUNCTION-TYPE>
+          <SHORT-NAME>BatteryObserver</SHORT-NAME>
+          <IS-ELEMENTARY>false</IS-ELEMENTARY>
+          <PORTS>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>capacitorBatteryStatus</SHORT-NAME>
+              <NAME></NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_PercentType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>sensedButtertVoltage</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_Voltage</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>sencedBatteryDoD</SHORT-NAME>
+              <NAME></NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_PercentType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+          </PORTS>
+        </ANALYSIS-FUNCTION-TYPE>
+        <FUNCTIONAL-DEVICE>
+          <SHORT-NAME>BatteryVoltageSensor</SHORT-NAME>
+          <IS-ELEMENTARY>false</IS-ELEMENTARY>
+          <PORTS>
+            <FUNCTION-FLOW-PORT UUID="">
+              <SHORT-NAME>sensedVoltage</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_Voltage</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT UUID="">
+              <SHORT-NAME>batteryVoltage</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_Voltage</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+          </PORTS>
+        </FUNCTIONAL-DEVICE>
+        <FUNCTIONAL-DEVICE>
+          <SHORT-NAME>BatteryDoDSensor</SHORT-NAME>
+          <NAME></NAME>
+          <IS-ELEMENTARY>false</IS-ELEMENTARY>
+          <PORTS>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>sensedBatteryDoD</SHORT-NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_PercentType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>batteryDoD</SHORT-NAME>
+              <NAME></NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_PercentType</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+          </PORTS>
+        </FUNCTIONAL-DEVICE>
+        <FUNCTIONAL-DEVICE>
+          <SHORT-NAME>MotorLoadCurrentSensor</SHORT-NAME>
+          <IS-ELEMENTARY>false</IS-ELEMENTARY>
+          <PORTS>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>monitoredCurrent</SHORT-NAME>
+              <DIRECTION>IN</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_Current</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+            <FUNCTION-FLOW-PORT>
+              <SHORT-NAME>sencedLoadCurrent</SHORT-NAME>
+              <NAME></NAME>
+              <DIRECTION>OUT</DIRECTION>
+              <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_Current</TYPE-TREF>
+            </FUNCTION-FLOW-PORT>
+          </PORTS>
+        </FUNCTIONAL-DEVICE>
+      </ELEMENTS>
+    </EA-PACKAGE>
+    <EA-PACKAGE UUID="">
+      <SHORT-NAME>DesignLevelElements</SHORT-NAME>
+      <NAME>DesignLevelElements</NAME>
+      <SUB-PACKAGES>
+        <EA-PACKAGE>
+          <SHORT-NAME>HW</SHORT-NAME>
+          <NAME>HW</NAME>
+          <ELEMENTS>
+            <NODE UUID="Node_4_9938">
+              <SHORT-NAME>BrakeFlexECU_T</SHORT-NAME>
+              <PINS>
+                <IO-HARDWARE-PIN UUID="IOHardwarePinIn_4_9981">
+                  <SHORT-NAME>BrakePedalHWIO</SHORT-NAME>
+                  <IS-GROUND>false</IS-GROUND>
+                  <TYPE>PWM</TYPE>
+                </IO-HARDWARE-PIN>
+                <COMMUNICATION-HARDWARE-PIN UUID="47c2241c-d57b-422f-9656-8c526155df05">
+                  <SHORT-NAME>ComHardwarePort1FLEXR1</SHORT-NAME>
+                </COMMUNICATION-HARDWARE-PIN>
+                <COMMUNICATION-HARDWARE-PIN UUID="a1eda743-b5f2-4246-823c-45ac51687d53">
+                  <SHORT-NAME>ComHardwarePort1FLEXR2</SHORT-NAME>
+                </COMMUNICATION-HARDWARE-PIN>
+              </PINS>
+              <PARTS>
+                <HARDWARE-COMPONENT-PROTOTYPE UUID="6e481439-d461-479c-a159-41d45a199c24">
+                  <SHORT-NAME>CPUTempSensorPt</SHORT-NAME>
+                  <TYPE-TREF TYPE="SENSOR">/DesignLevelElements/HW/CPUTempSensor_T</TYPE-TREF>
+                </HARDWARE-COMPONENT-PROTOTYPE>
+              </PARTS>
+              <EXECUTION-RATE>1.0</EXECUTION-RATE>
+            </NODE>
+            <SENSOR UUID="Sensor_4_9930">
+              <SHORT-NAME>BrakePedalSensor_AT</SHORT-NAME>
+              <PINS>
+                <IO-HARDWARE-PIN UUID="IOHardwarePinOut_4_9971">
+                  <SHORT-NAME>ElSignalOut</SHORT-NAME>
+                  <IS-GROUND>false</IS-GROUND>
+                  <TYPE>PWM</TYPE>
+                </IO-HARDWARE-PIN>
+              </PINS>
+            </SENSOR>
+            <SENSOR UUID="219569e7-6503-4263-b28c-d31f581c4494">
+              <SHORT-NAME>CPUTempSensor_T</SHORT-NAME>
+            </SENSOR>
+            <ACTUATOR UUID="Actuator_4_10069">
+              <SHORT-NAME>BrakeActuator_AT</SHORT-NAME>
+              <PINS>
+                <IO-HARDWARE-PIN UUID="IOHardwarePinIn_4_10281">
+                  <SHORT-NAME>ElSignalIn</SHORT-NAME>
+                  <IS-GROUND>true</IS-GROUND>
+                  <TYPE>PWM</TYPE>
+                </IO-HARDWARE-PIN>
+              </PINS>
+            </ACTUATOR>
+            <HARDWARE-COMPONENT-TYPE UUID="0d7fdb10-a200-4dc0-94d5-ea8f0fced693">
+              <SHORT-NAME>HDA_T</SHORT-NAME>
+              <CONNECTORS>
+                <HARDWARE-CONNECTOR UUID="HardwareConnector_4_9963">
+                  <SHORT-NAME>HC1</SHORT-NAME>
+                  <NAME>HardwareConnector_4_9963</NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <HARDWARE-COMPONENT-PROTOTYPE-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/DesignLevelElements/HW/HDA_T/BrakeECU</HARDWARE-COMPONENT-PROTOTYPE-REF>
+                      <HARDWARE-PIN-REF TYPE="IO-HARDWARE-PIN">/DesignLevelElements/HW/BrakeFlexECU_T/BrakePedalHWIO</HARDWARE-PIN-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <HARDWARE-COMPONENT-PROTOTYPE-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/DesignLevelElements/HW/HDA_T/pBrakePedalSensor</HARDWARE-COMPONENT-PROTOTYPE-REF>
+                      <HARDWARE-PIN-REF TYPE="IO-HARDWARE-PIN">/DesignLevelElements/HW/BrakePedalSensor_AT/ElSignalOut</HARDWARE-PIN-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </HARDWARE-CONNECTOR>
+                <HARDWARE-CONNECTOR UUID="HardwareConnector_4_10038">
+                  <SHORT-NAME>HC2</SHORT-NAME>
+                  <NAME>HardwareConnector_4_10038</NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <HARDWARE-COMPONENT-PROTOTYPE-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/DesignLevelElements/HW/HDA_T/WheelECUFL</HARDWARE-COMPONENT-PROTOTYPE-REF>
+                      <HARDWARE-PIN-REF TYPE="IO-HARDWARE-PIN">/DesignLevelElements/HW/Wheel_FlexECU_T/WheelSpeedSensorHWIO</HARDWARE-PIN-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <HARDWARE-COMPONENT-PROTOTYPE-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/DesignLevelElements/HW/HDA_T/WheelSpeedSensorFL</HARDWARE-COMPONENT-PROTOTYPE-REF>
+                      <HARDWARE-PIN-REF TYPE="IO-HARDWARE-PIN">/DesignLevelElements/HW/HW_Encoder/WheelSpeedSensorIOPort</HARDWARE-PIN-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </HARDWARE-CONNECTOR>
+                <HARDWARE-CONNECTOR UUID="75a05f97-e873-4a26-8fba-7457c93c6bfd">
+                  <SHORT-NAME>FlexRayWire1</SHORT-NAME>
+                  <NAME>HardwareConnector_4_10156</NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <HARDWARE-COMPONENT-PROTOTYPE-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/DesignLevelElements/HW/HDA_T/BrakeECU</HARDWARE-COMPONENT-PROTOTYPE-REF>
+                      <HARDWARE-PIN-REF TYPE="COMMUNICATION-HARDWARE-PIN">/DesignLevelElements/HW/BrakeFlexECU_T/ComHardwarePort1FLEXR1</HARDWARE-PIN-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <HARDWARE-COMPONENT-PROTOTYPE-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/DesignLevelElements/HW/HDA_T/WheelECUFL</HARDWARE-COMPONENT-PROTOTYPE-REF>
+                      <HARDWARE-PIN-REF TYPE="COMMUNICATION-HARDWARE-PIN">/DesignLevelElements/HW/Wheel_FlexECU_T/ComHardwarePort1FLEXR1</HARDWARE-PIN-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </HARDWARE-CONNECTOR>
+                <HARDWARE-CONNECTOR UUID="011a184c-4f9e-4e73-80a5-871ccfb004b7">
+                  <SHORT-NAME>FlexRayWire2</SHORT-NAME>
+                  <NAME>HardwareConnector_4_10156</NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <HARDWARE-COMPONENT-PROTOTYPE-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/DesignLevelElements/HW/HDA_T/BrakeECU</HARDWARE-COMPONENT-PROTOTYPE-REF>
+                      <HARDWARE-PIN-REF TYPE="COMMUNICATION-HARDWARE-PIN">/DesignLevelElements/HW/BrakeFlexECU_T/ComHardwarePort1FLEXR2</HARDWARE-PIN-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <HARDWARE-COMPONENT-PROTOTYPE-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/DesignLevelElements/HW/HDA_T/WheelECUFL</HARDWARE-COMPONENT-PROTOTYPE-REF>
+                      <HARDWARE-PIN-REF TYPE="COMMUNICATION-HARDWARE-PIN">/DesignLevelElements/HW/Wheel_FlexECU_T/ComHardwarePort1FLEXR2</HARDWARE-PIN-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </HARDWARE-CONNECTOR>
+                <HARDWARE-CONNECTOR UUID="HardwareConnector_4_10265">
+                  <SHORT-NAME>HC3</SHORT-NAME>
+                  <NAME>HardwareConnector_4_10265</NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <HARDWARE-COMPONENT-PROTOTYPE-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/DesignLevelElements/HW/HDA_T/WheelECUFL</HARDWARE-COMPONENT-PROTOTYPE-REF>
+                      <HARDWARE-PIN-REF TYPE="IO-HARDWARE-PIN">/DesignLevelElements/HW/Wheel_FlexECU_T/BrakeActuatorHWIO</HARDWARE-PIN-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <HARDWARE-COMPONENT-PROTOTYPE-REF TYPE="HARDWARE-COMPONENT-PROTOTYPE">/DesignLevelElements/HW/HDA_T/BrakeActuatorFL</HARDWARE-COMPONENT-PROTOTYPE-REF>
+                      <HARDWARE-PIN-REF TYPE="IO-HARDWARE-PIN">/DesignLevelElements/HW/BrakeActuator_AT/ElSignalIn</HARDWARE-PIN-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </HARDWARE-CONNECTOR>
+              </CONNECTORS>
+              <PARTS>
+                <HARDWARE-COMPONENT-PROTOTYPE UUID="1ee9f144-625f-4071-a708-a21b1dcb6142">
+                  <SHORT-NAME>WheelSpeedSensorFL</SHORT-NAME>
+                  <TYPE-TREF TYPE="SENSOR">/DesignLevelElements/HW/HW_Encoder</TYPE-TREF>
+                </HARDWARE-COMPONENT-PROTOTYPE>
+                <HARDWARE-COMPONENT-PROTOTYPE UUID="5d301ebc-43d1-4314-8e75-94bd4a85493c">
+                  <SHORT-NAME>pBrakePedalSensor</SHORT-NAME>
+                  <TYPE-TREF TYPE="SENSOR">/DesignLevelElements/HW/BrakePedalSensor_AT</TYPE-TREF>
+                </HARDWARE-COMPONENT-PROTOTYPE>
+                <HARDWARE-COMPONENT-PROTOTYPE UUID="44047d75-4c6f-45b7-bf3d-8da388c04613">
+                  <SHORT-NAME>WheelECUFL</SHORT-NAME>
+                  <TYPE-TREF TYPE="NODE">/DesignLevelElements/HW/Wheel_FlexECU_T</TYPE-TREF>
+                </HARDWARE-COMPONENT-PROTOTYPE>
+                <HARDWARE-COMPONENT-PROTOTYPE UUID="fd91d840-1b00-4b84-be46-a1f72c49976e">
+                  <SHORT-NAME>BrakeActuatorFL</SHORT-NAME>
+                  <TYPE-TREF TYPE="ACTUATOR">/DesignLevelElements/HW/BrakeActuator_AT</TYPE-TREF>
+                </HARDWARE-COMPONENT-PROTOTYPE>
+                <HARDWARE-COMPONENT-PROTOTYPE UUID="00120d3b-1723-4805-9a5e-4598315b1aa5">
+                  <SHORT-NAME>BrakeECU</SHORT-NAME>
+                  <TYPE-TREF TYPE="NODE">/DesignLevelElements/HW/BrakeFlexECU_T</TYPE-TREF>
+                </HARDWARE-COMPONENT-PROTOTYPE>
+                <HARDWARE-COMPONENT-PROTOTYPE UUID="114c4211-7c49-4764-a526-18055f3c141c">
+                  <SHORT-NAME>BrakeActuatorFR</SHORT-NAME>
+                  <TYPE-TREF TYPE="ACTUATOR">/DesignLevelElements/HW/BrakeActuator_AT</TYPE-TREF>
+                </HARDWARE-COMPONENT-PROTOTYPE>
+                <HARDWARE-COMPONENT-PROTOTYPE UUID="22f94be5-bc70-4fd8-ac13-4995ba8df2da">
+                  <SHORT-NAME>WheelECUFR</SHORT-NAME>
+                  <TYPE-TREF TYPE="NODE">/DesignLevelElements/HW/Wheel_FlexECU_T</TYPE-TREF>
+                </HARDWARE-COMPONENT-PROTOTYPE>
+                <HARDWARE-COMPONENT-PROTOTYPE UUID="a8fbf4a4-2d62-4c96-bd8c-a1072d4d51b2">
+                  <SHORT-NAME>BrakeActuatorRL</SHORT-NAME>
+                  <TYPE-TREF TYPE="ACTUATOR">/DesignLevelElements/HW/BrakeActuator_AT</TYPE-TREF>
+                </HARDWARE-COMPONENT-PROTOTYPE>
+                <HARDWARE-COMPONENT-PROTOTYPE UUID="2af8bbc0-c614-4d44-9727-4e461b721446">
+                  <SHORT-NAME>WheelECURL</SHORT-NAME>
+                  <TYPE-TREF TYPE="NODE">/DesignLevelElements/HW/Wheel_FlexECU_T</TYPE-TREF>
+                </HARDWARE-COMPONENT-PROTOTYPE>
+                <HARDWARE-COMPONENT-PROTOTYPE UUID="28486a87-f4c7-4916-b12a-ee08f6afe5ac">
+                  <SHORT-NAME>BrakeActuatorRR</SHORT-NAME>
+                  <TYPE-TREF TYPE="ACTUATOR">/DesignLevelElements/HW/BrakeActuator_AT</TYPE-TREF>
+                </HARDWARE-COMPONENT-PROTOTYPE>
+                <HARDWARE-COMPONENT-PROTOTYPE UUID="3737a75a-4679-4a23-b531-d13244dc8a64">
+                  <SHORT-NAME>WheelECURR</SHORT-NAME>
+                  <TYPE-TREF TYPE="NODE">/DesignLevelElements/HW/Wheel_FlexECU_T</TYPE-TREF>
+                </HARDWARE-COMPONENT-PROTOTYPE>
+                <HARDWARE-COMPONENT-PROTOTYPE UUID="3070e1e4-a1f1-4136-bcc3-5dfbec8f7571">
+                  <SHORT-NAME>WheelSpeedSensorFR</SHORT-NAME>
+                  <TYPE-TREF TYPE="SENSOR">/DesignLevelElements/HW/HW_Encoder</TYPE-TREF>
+                </HARDWARE-COMPONENT-PROTOTYPE>
+                <HARDWARE-COMPONENT-PROTOTYPE UUID="2fefd224-871e-47b6-acca-8fbe5c6a032c">
+                  <SHORT-NAME>WheelSpeedSensorRL</SHORT-NAME>
+                  <TYPE-TREF TYPE="SENSOR">/DesignLevelElements/HW/HW_Encoder</TYPE-TREF>
+                </HARDWARE-COMPONENT-PROTOTYPE>
+                <HARDWARE-COMPONENT-PROTOTYPE UUID="fb06e0c7-98f1-469f-bd81-5eed89f12000">
+                  <SHORT-NAME>WheelSpeedSensorRR</SHORT-NAME>
+                  <TYPE-TREF TYPE="SENSOR">/DesignLevelElements/HW/HW_Encoder</TYPE-TREF>
+                </HARDWARE-COMPONENT-PROTOTYPE>
+              </PARTS>
+            </HARDWARE-COMPONENT-TYPE>
+            <NODE UUID="Node_4_10013">
+              <SHORT-NAME>Wheel_FlexECU_T</SHORT-NAME>
+              <PINS>
+                <IO-HARDWARE-PIN UUID="IOHardwarePinIn_4_10056">
+                  <SHORT-NAME>WheelSpeedSensorHWIO</SHORT-NAME>
+                  <IS-GROUND>false</IS-GROUND>
+                  <TYPE>PWM</TYPE>
+                </IO-HARDWARE-PIN>
+                <IO-HARDWARE-PIN UUID="IOHardwarePinOut_4_10273">
+                  <SHORT-NAME>BrakeActuatorHWIO</SHORT-NAME>
+                  <IS-GROUND>false</IS-GROUND>
+                  <TYPE>PWM</TYPE>
+                </IO-HARDWARE-PIN>
+                <COMMUNICATION-HARDWARE-PIN UUID="115ce558-d619-4bc0-a3e0-60046924b693">
+                  <SHORT-NAME>ComHardwarePort1FLEXR1</SHORT-NAME>
+                </COMMUNICATION-HARDWARE-PIN>
+                <COMMUNICATION-HARDWARE-PIN UUID="ec37ee76-a332-480a-822f-68b10289b651">
+                  <SHORT-NAME>ComHardwarePort1FLEXR2</SHORT-NAME>
+                </COMMUNICATION-HARDWARE-PIN>
+              </PINS>
+              <EXECUTION-RATE>1.0</EXECUTION-RATE>
+            </NODE>
+            <SENSOR UUID="Sensor_4_9994">
+              <SHORT-NAME>HW_Encoder</SHORT-NAME>
+              <PINS>
+                <IO-HARDWARE-PIN UUID="IOHardwarePinOut_4_10046">
+                  <SHORT-NAME>WheelSpeedSensorIOPort</SHORT-NAME>
+                  <IS-GROUND>false</IS-GROUND>
+                  <TYPE>PWM</TYPE>
+                </IO-HARDWARE-PIN>
+              </PINS>
+            </SENSOR>
+          </ELEMENTS>
+        </EA-PACKAGE>
+        <EA-PACKAGE>
+          <SHORT-NAME>FCN</SHORT-NAME>
+          <ELEMENTS>
+            <DESIGN-FUNCTION-TYPE UUID="6c3b3a0c-e263-44ff-9bd5-ebedbda74bec">
+              <SHORT-NAME>ABS_T</SHORT-NAME>
+              <IS-ELEMENTARY>true</IS-ELEMENTARY>
+              <PORTS>
+                <FUNCTION-FLOW-PORT UUID="26d5cd15-9efd-4182-9ac7-bc9353ca37c1">
+                  <SHORT-NAME>RequestedTorqueIn</SHORT-NAME>
+                  <NAME></NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT>
+                  <SHORT-NAME>ABSBrakeTorqueOut</SHORT-NAME>
+                  <DIRECTION>OUT</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT>
+                  <SHORT-NAME>WheelSpeedIn</SHORT-NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_WheelSpeedType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT>
+                  <SHORT-NAME>VehicleSpeed</SHORT-NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_WheelSpeedType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+              </PORTS>
+            </DESIGN-FUNCTION-TYPE>
+            <DESIGN-FUNCTION-TYPE UUID="366e8a9f-cff4-4ff7-a1a5-68a9197db314">
+              <SHORT-NAME>BBW_FDA</SHORT-NAME>
+              <IS-ELEMENTARY>false</IS-ELEMENTARY>
+              <CONNECTORS>
+                <FUNCTION-CONNECTOR UUID="ae82ec7d-a5b3-4096-89ce-a88a1a90470f">
+                  <SHORT-NAME>GlobalCtrlTorqueFL_ABS_FL</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/BrakeTorqueFL</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/ABS_FL_Pt</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/ABS_T/RequestedTorqueIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR UUID="59a15561-87f9-448e-a132-d2d4e011c6d4">
+                  <SHORT-NAME>GlobalCtrlTorqueFR_ABS_FR</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/BrakeTorqueFR</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/ABS_FR_Pt</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/ABS_T/RequestedTorqueIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR UUID="07e5aab0-b31e-4c2e-a8ce-8a0d11a731ee">
+                  <SHORT-NAME>GlobalCtrlTorqueRL_ABS_RL</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/BrakeTorqueRL</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/ABS_RL_Pt</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/ABS_T/RequestedTorqueIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR UUID="874a63e1-126c-4ffd-9338-6005133513b4">
+                  <SHORT-NAME>GlobalCtrlTorqueRR_ABS_RR</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/BrakeTorqueRR</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/ABS_RR_Pt</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/ABS_T/RequestedTorqueIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>PedalSensorLDM_BrakePositionPerc</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pBrakePedalLDM</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/BrakePedalLDM_T/PositionPercentOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pBrakeTorqueMap</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/BrakeTorqMap/BrakePedalPos_percentIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>DriverTorqueReqOut_DriverTorqueReqIn</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/DriverReqTorqueIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pBrakeTorqueMap</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/BrakeTorqMap/DriverReqTorqOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>ABSFLOUT_LDMAcuatorFL</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/ABS_FL_Pt</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/ABS_T/ABSBrakeTorqueOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Brake_FL</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/BrakeActuatorLDM/TorqCmdIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>LDMAcuatorFL_ActuatorFL</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Brake_FL</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/BrakeActuatorLDM/ElSignalOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pHW_Brake_FL</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/HW_Brake_T/ElSignalIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>PedalSensor_PedalSensorLDM</SHORT-NAME>
+                  <NAME>PedalSensor_PedalSensorLDM</NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pBrakePedalSensor</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/BrakePedalSensor_T/ElSignalOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pBrakePedalLDM</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/BrakePedalLDM_T/ElSignalIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>LDMEncoderFLOut_GlobalCtrlFLIn</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Sensor_FL</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/WhlSpdSensorLDM_T/WheelSpeedOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/WheelSpeed_FLIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>EncoderFL_LDMEncoderFL</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pHW_Encoder_FL</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/HW_Encoder_T/TicksOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Sensor_FL</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/WhlSpdSensorLDM_T/TicksIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>EncoderFR_LDMEncoderFR</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pHW_Encoder_FR</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/HW_Encoder_T/TicksOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Sensor_FR</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/WhlSpdSensorLDM_T/TicksIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>EncoderRL_LDMEncoderRL</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pHW_Encoder_RL</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/HW_Encoder_T/TicksOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Sensor_RL</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/WhlSpdSensorLDM_T/TicksIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>EncoderRR_LDMEncoderRR</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pHW_Encoder_RR</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/HW_Encoder_T/TicksOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Sensor_RR</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/WhlSpdSensorLDM_T/TicksIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>LDMEncoderFROut_GlobalCtrlFRIn</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Sensor_FR</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/WhlSpdSensorLDM_T/WheelSpeedOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/WheelSpeed_FRIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>LDMEncoderRLOut_GlobalCtrlRLIn</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Sensor_RL</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/WhlSpdSensorLDM_T/WheelSpeedOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/WheelSpeed_RLIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>LDMEncoderRROut_GlobalCtrlRRIn</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Sensor_RR</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/WhlSpdSensorLDM_T/WheelSpeedOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pGlobalBrakeController</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/GlobalBrakeController/WheelSpeed_RRIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>ABSFROUT_LDMAcuatorFR</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/ABS_FR_Pt</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/ABS_T/ABSBrakeTorqueOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Brake_FR</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/BrakeActuatorLDM/TorqCmdIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>ABSRLOUT_LDMAcuatorRL</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/ABS_RL_Pt</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/ABS_T/ABSBrakeTorqueOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Brake_RL</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/BrakeActuatorLDM/TorqCmdIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>ABSRROUT_LDMAcuatorRR</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/ABS_RR_Pt</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/ABS_T/ABSBrakeTorqueOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Brake_RR</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/BrakeActuatorLDM/TorqCmdIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>LDMAcuatorFR_ActuatorFR</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Brake_FR</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/BrakeActuatorLDM/ElSignalOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pHW_Brake_FR</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/HW_Brake_T/ElSignalIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>LDMAcuatorRL_ActuatorRL</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Brake_RL</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/BrakeActuatorLDM/ElSignalOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pHW_Brake_RL</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/HW_Brake_T/ElSignalIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>LDMAcuatorRR_ActuatorRR</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Brake_RR</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/BrakeActuatorLDM/ElSignalOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pHW_Brake_RR</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/HW_Brake_T/ElSignalIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>LDMEncoderFLOut_ABSFLIn</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Sensor_FL</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/WhlSpdSensorLDM_T/WheelSpeedOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/ABS_FL_Pt</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/ABS_T/WheelSpeedIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>LDMEncoderFROut_ABSFRIn</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Sensor_FR</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/WhlSpdSensorLDM_T/WheelSpeedOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/ABS_FR_Pt</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/ABS_T/WheelSpeedIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>LDMEncoderRLOut_ABSRLIn</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Sensor_RL</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/WhlSpdSensorLDM_T/WheelSpeedOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/ABS_RL_Pt</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/ABS_T/WheelSpeedIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+                <FUNCTION-CONNECTOR>
+                  <SHORT-NAME>LDMEncoderRROut_ABSRRIn</SHORT-NAME>
+                  <PORT-IREFS>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/pLDM_Sensor_RR</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/WhlSpdSensorLDM_T/WheelSpeedOut</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                    <PORT-IREF>
+                      <FUNCTION-PROTOTYPE-REF TYPE="DESIGN-FUNCTION-PROTOTYPE">/DesignLevelElements/FCN/BBW_FDA/ABS_RR_Pt</FUNCTION-PROTOTYPE-REF>
+                      <FUNCTION-PORT-REF TYPE="FUNCTION-FLOW-PORT">/DesignLevelElements/FCN/ABS_T/WheelSpeedIn</FUNCTION-PORT-REF>
+                    </PORT-IREF>
+                  </PORT-IREFS>
+                </FUNCTION-CONNECTOR>
+              </CONNECTORS>
+              <PARTS>
+                <DESIGN-FUNCTION-PROTOTYPE UUID="a8c98aa2-0d57-4435-b838-b9846e7c3393">
+                  <SHORT-NAME>ABS_FL_Pt</SHORT-NAME>
+                  <TYPE-TREF TYPE="DESIGN-FUNCTION-TYPE">/DesignLevelElements/FCN/ABS_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE UUID="33515a9e-30e2-4035-9165-42042e1b8d8f">
+                  <SHORT-NAME>pGlobalBrakeController</SHORT-NAME>
+                  <TYPE-TREF TYPE="DESIGN-FUNCTION-TYPE">/DesignLevelElements/FCN/GlobalBrakeController</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE UUID="6ff41f57-ee9d-4ea4-af89-350e4226b47b">
+                  <SHORT-NAME>ABS_FR_Pt</SHORT-NAME>
+                  <TYPE-TREF TYPE="DESIGN-FUNCTION-TYPE">/DesignLevelElements/FCN/ABS_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE UUID="2b63f647-70d6-4c17-bc75-cd8d823c0412">
+                  <SHORT-NAME>ABS_RL_Pt</SHORT-NAME>
+                  <TYPE-TREF TYPE="DESIGN-FUNCTION-TYPE">/DesignLevelElements/FCN/ABS_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE UUID="b11f1242-1f88-45e2-829c-45275b991463">
+                  <SHORT-NAME>ABS_RR_Pt</SHORT-NAME>
+                  <TYPE-TREF TYPE="DESIGN-FUNCTION-TYPE">/DesignLevelElements/FCN/ABS_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE UUID="e869c5c8-878f-4755-8d6b-38900d037774">
+                  <SHORT-NAME>pBrakePedalLDM</SHORT-NAME>
+                  <TYPE-TREF TYPE="DESIGN-FUNCTION-TYPE">/DesignLevelElements/FCN/BrakePedalLDM_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pBrakeTorqueMap</SHORT-NAME>
+                  <TYPE-TREF TYPE="DESIGN-FUNCTION-TYPE">/DesignLevelElements/FCN/BrakeTorqMap</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pLDM_Brake_FL</SHORT-NAME>
+                  <TYPE-TREF TYPE="LOCAL-DEVICE-MANAGER">/DesignLevelElements/FCN/BrakeActuatorLDM</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pHW_Brake_FL</SHORT-NAME>
+                  <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/HW_Brake_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pBrakePedalSensor</SHORT-NAME>
+                  <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/BrakePedalSensor_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pLDM_Sensor_FL</SHORT-NAME>
+                  <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/WhlSpdSensorLDM_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pHW_Encoder_FL</SHORT-NAME>
+                  <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/HW_Encoder_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pHW_Encoder_FR</SHORT-NAME>
+                  <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/HW_Encoder_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pHW_Encoder_RL</SHORT-NAME>
+                  <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/HW_Encoder_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pHW_Encoder_RR</SHORT-NAME>
+                  <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/HW_Brake_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pLDM_Sensor_FR</SHORT-NAME>
+                  <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/WhlSpdSensorLDM_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pLDM_Sensor_RL</SHORT-NAME>
+                  <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/WhlSpdSensorLDM_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pLDM_Sensor_RR</SHORT-NAME>
+                  <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/WhlSpdSensorLDM_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pLDM_Brake_FR</SHORT-NAME>
+                  <TYPE-TREF TYPE="LOCAL-DEVICE-MANAGER">/DesignLevelElements/FCN/BrakeActuatorLDM</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pLDM_Brake_RL</SHORT-NAME>
+                  <TYPE-TREF TYPE="LOCAL-DEVICE-MANAGER">/DesignLevelElements/FCN/BrakeActuatorLDM</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pLDM_Brake_RR</SHORT-NAME>
+                  <TYPE-TREF TYPE="LOCAL-DEVICE-MANAGER">/DesignLevelElements/FCN/BrakeActuatorLDM</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pHW_Brake_FR</SHORT-NAME>
+                  <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/HW_Brake_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pHW_Brake_RL</SHORT-NAME>
+                  <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/HW_Brake_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE>
+                  <SHORT-NAME>pHW_Brake_RR</SHORT-NAME>
+                  <TYPE-TREF TYPE="HARDWARE-FUNCTION-TYPE">/DesignLevelElements/FCN/HW_Brake_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+              </PARTS>
+            </DESIGN-FUNCTION-TYPE>
+            <DESIGN-FUNCTION-TYPE UUID="ac557e94-6099-45e0-8730-5004b720704e">
+              <SHORT-NAME>BrakeBlending_T</SHORT-NAME>
+              <IS-ELEMENTARY>false</IS-ELEMENTARY>
+              <PORTS>
+                <FUNCTION-FLOW-PORT UUID="72d1c882-b1d7-41fa-b4ef-ce7e4c4e8619">
+                  <SHORT-NAME>BrakeRequest</SHORT-NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_PercentType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT UUID="e4ca3340-2943-4e33-9060-a9a6a882cc39">
+                  <SHORT-NAME>BrakeRequestBlended</SHORT-NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_PercentType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+              </PORTS>
+              <PARTS>
+                <DESIGN-FUNCTION-PROTOTYPE UUID="21ab6a0c-b911-4c04-9ee6-c9a71697c645">
+                  <SHORT-NAME>Diag_pt</SHORT-NAME>
+                  <TYPE-TREF TYPE="DESIGN-FUNCTION-TYPE">/DesignLevelElements/FCN/Diag_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+              </PARTS>
+            </DESIGN-FUNCTION-TYPE>
+            <DESIGN-FUNCTION-TYPE UUID="491f2824-f012-4077-986a-0890000b5e1f">
+              <SHORT-NAME>GlobalBrakeController</SHORT-NAME>
+              <IS-ELEMENTARY>false</IS-ELEMENTARY>
+              <PORTS>
+                <FUNCTION-FLOW-PORT UUID="eb7137ff-9142-46b2-b0e3-3efe281f5616">
+                  <SHORT-NAME>BrakeTorqueFL</SHORT-NAME>
+                  <DIRECTION>OUT</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT UUID="f276f541-f1ef-4a58-8544-2cf530c857b6">
+                  <SHORT-NAME>BrakeRequest</SHORT-NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_PercentType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT UUID="80f07acd-bba6-463f-8bde-4d3c2388a039">
+                  <SHORT-NAME>BrakeTorqueFR</SHORT-NAME>
+                  <DIRECTION>OUT</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT UUID="578947e5-024d-4ffb-8f52-7c35a06417a2">
+                  <SHORT-NAME>BrakeTorqueRL</SHORT-NAME>
+                  <DIRECTION>OUT</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT UUID="079e9064-9b14-4243-94ec-37a6760c31f1">
+                  <SHORT-NAME>BrakeTorqueRR</SHORT-NAME>
+                  <DIRECTION>OUT</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT>
+                  <SHORT-NAME>DriverReqTorqueIn</SHORT-NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT>
+                  <SHORT-NAME>WheelSpeed_FLIn</SHORT-NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_WheelSpeedType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT>
+                  <SHORT-NAME>WheelSpeed_FRIn</SHORT-NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_WheelSpeedType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT>
+                  <SHORT-NAME>WheelSpeed_RLIn</SHORT-NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_WheelSpeedType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT>
+                  <SHORT-NAME>WheelSpeed_RRIn</SHORT-NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_WheelSpeedType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+              </PORTS>
+              <PARTS>
+                <DESIGN-FUNCTION-PROTOTYPE UUID="0c5dc9b6-4830-4517-b0f0-0d9d6445c62d">
+                  <SHORT-NAME>BrakeBlending_pt</SHORT-NAME>
+                  <TYPE-TREF TYPE="DESIGN-FUNCTION-TYPE">/DesignLevelElements/FCN/BrakeBlending_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+                <DESIGN-FUNCTION-PROTOTYPE UUID="20063c4a-627e-4718-9cb9-5f366894324c">
+                  <SHORT-NAME>BrakeControllerRequests_pt</SHORT-NAME>
+                  <TYPE-TREF TYPE="DESIGN-FUNCTION-TYPE">/DesignLevelElements/FCN/BrakeControllerRequests_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+              </PARTS>
+            </DESIGN-FUNCTION-TYPE>
+            <DESIGN-FUNCTION-TYPE UUID="6d6d9a5e-7707-4dee-8e36-a22eb185d069">
+              <SHORT-NAME>BrakeControllerRequests_T</SHORT-NAME>
+              <IS-ELEMENTARY>true</IS-ELEMENTARY>
+              <PORTS>
+                <FUNCTION-FLOW-PORT UUID="82ad9add-32de-4aa9-b5ef-8141ef04a67a">
+                  <SHORT-NAME>BrakeTorqueFL</SHORT-NAME>
+                  <DIRECTION>OUT</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT UUID="023df543-8033-4322-9264-b11511be73ec">
+                  <SHORT-NAME>BrakeRequest</SHORT-NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_PercentType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT UUID="043285fc-624c-4d93-8b9d-7ad62f6bc432">
+                  <SHORT-NAME>BrakeTorqueFR</SHORT-NAME>
+                  <DIRECTION>OUT</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT UUID="a91d8f06-b276-4a51-8fca-69ec191dd8fa">
+                  <SHORT-NAME>BrakeTorqueRL</SHORT-NAME>
+                  <DIRECTION>OUT</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT UUID="f9045244-69b0-44a9-a3ad-a751964b641f">
+                  <SHORT-NAME>BrakeTorqueRR</SHORT-NAME>
+                  <DIRECTION>OUT</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+              </PORTS>
+            </DESIGN-FUNCTION-TYPE>
+            <DESIGN-FUNCTION-TYPE UUID="639d0281-e07c-4edf-86f5-4a3ce06fb215">
+              <SHORT-NAME>Diag_T</SHORT-NAME>
+              <IS-ELEMENTARY>true</IS-ELEMENTARY>
+              <PORTS>
+                <FUNCTION-CLIENT-SERVER-PORT>
+                  <SHORT-NAME>DiagRequest</SHORT-NAME>
+                  <NAME></NAME>
+                  <KIND>CLIENT</KIND>
+                  <TYPE-TREF TYPE="FUNCTION-CLIENT-SERVER-INTERFACE">/DesignLevelElements/FCN/diagnosticsInterface</TYPE-TREF>
+                </FUNCTION-CLIENT-SERVER-PORT>
+              </PORTS>
+            </DESIGN-FUNCTION-TYPE>
+            <DESIGN-FUNCTION-TYPE UUID="e65454e0-fbae-4b1a-a282-1aa163c8ca9e">
+              <SHORT-NAME>BrakePedalLDM_T</SHORT-NAME>
+              <IS-ELEMENTARY>false</IS-ELEMENTARY>
+              <PORTS>
+                <FUNCTION-FLOW-PORT UUID="014110f7-039d-4b9f-a28d-76cce381b898">
+                  <SHORT-NAME>PositionPercentOut</SHORT-NAME>
+                  <DIRECTION>OUT</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_PercentType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT>
+                  <SHORT-NAME>ElSignalIn</SHORT-NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyFloatDatatype</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+              </PORTS>
+              <PARTS>
+                <DESIGN-FUNCTION-PROTOTYPE UUID="87d63368-8ba0-4568-bb98-d1b130b9e692">
+                  <SHORT-NAME>Diag_Pt</SHORT-NAME>
+                  <TYPE-TREF TYPE="DESIGN-FUNCTION-TYPE">/DesignLevelElements/FCN/Diag_T</TYPE-TREF>
+                </DESIGN-FUNCTION-PROTOTYPE>
+              </PARTS>
+            </DESIGN-FUNCTION-TYPE>
+            <DESIGN-FUNCTION-TYPE>
+              <SHORT-NAME>BrakeTorqMap</SHORT-NAME>
+              <IS-ELEMENTARY>false</IS-ELEMENTARY>
+              <PORTS>
+                <FUNCTION-FLOW-PORT UUID="">
+                  <SHORT-NAME>BrakePedalPos_percentIn</SHORT-NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_PercentType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT>
+                  <SHORT-NAME>DriverReqTorqOut</SHORT-NAME>
+                  <DIRECTION>OUT</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+              </PORTS>
+            </DESIGN-FUNCTION-TYPE>
+            <LOCAL-DEVICE-MANAGER>
+              <SHORT-NAME>BrakeActuatorLDM</SHORT-NAME>
+              <IS-ELEMENTARY>false</IS-ELEMENTARY>
+              <PORTS>
+                <FUNCTION-FLOW-PORT>
+                  <SHORT-NAME>TorqCmdIn</SHORT-NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT>
+                  <SHORT-NAME>ElSignalOut</SHORT-NAME>
+                  <DIRECTION>OUT</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_PercentType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+              </PORTS>
+            </LOCAL-DEVICE-MANAGER>
+            <HARDWARE-FUNCTION-TYPE>
+              <SHORT-NAME>HW_Brake_T</SHORT-NAME>
+              <IS-ELEMENTARY>false</IS-ELEMENTARY>
+              <PORTS>
+                <FUNCTION-FLOW-PORT>
+                  <SHORT-NAME>ElSignalIn</SHORT-NAME>
+                  <NAME></NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyFloatDatatype</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT UUID="">
+                  <SHORT-NAME>BrakeTorque</SHORT-NAME>
+                  <CATEGORY>c</CATEGORY>
+                  <DIRECTION>OUT</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_TorqueType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+              </PORTS>
+              <HARDWARE-COMPONENT-REF TYPE="ACTUATOR">/DesignLevelElements/HW/BrakeActuator_AT</HARDWARE-COMPONENT-REF>
+            </HARDWARE-FUNCTION-TYPE>
+            <HARDWARE-FUNCTION-TYPE>
+              <SHORT-NAME>BrakePedalSensor_T</SHORT-NAME>
+              <IS-ELEMENTARY>false</IS-ELEMENTARY>
+              <PORTS>
+                <FUNCTION-FLOW-PORT>
+                  <SHORT-NAME>ElSignalOut</SHORT-NAME>
+                  <DIRECTION>OUT</DIRECTION>
+                  <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyFloatDatatype</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+              </PORTS>
+              <HARDWARE-COMPONENT-REF TYPE="SENSOR">/DesignLevelElements/HW/BrakePedalSensor_AT</HARDWARE-COMPONENT-REF>
+            </HARDWARE-FUNCTION-TYPE>
+            <HARDWARE-FUNCTION-TYPE>
+              <SHORT-NAME>WhlSpdSensorLDM_T</SHORT-NAME>
+              <IS-ELEMENTARY>false</IS-ELEMENTARY>
+              <PORTS>
+                <FUNCTION-FLOW-PORT>
+                  <SHORT-NAME>WheelSpeedOut</SHORT-NAME>
+                  <DIRECTION>OUT</DIRECTION>
+                  <TYPE-TREF TYPE="RANGEABLE-VALUE-TYPE">/DataTypesPackage/AA_WheelSpeedType</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT>
+                  <SHORT-NAME>TicksIn</SHORT-NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyFloatDatatype</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+              </PORTS>
+              <HARDWARE-COMPONENT-REF TYPE="SENSOR">/DesignLevelElements/HW/HW_Encoder</HARDWARE-COMPONENT-REF>
+            </HARDWARE-FUNCTION-TYPE>
+            <HARDWARE-FUNCTION-TYPE>
+              <SHORT-NAME>HW_Encoder_T</SHORT-NAME>
+              <IS-ELEMENTARY>false</IS-ELEMENTARY>
+              <PORTS>
+                <FUNCTION-FLOW-PORT>
+                  <SHORT-NAME>TicksOut</SHORT-NAME>
+                  <DIRECTION>OUT</DIRECTION>
+                  <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyFloatDatatype</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+                <FUNCTION-FLOW-PORT UUID="">
+                  <SHORT-NAME>Rotation</SHORT-NAME>
+                  <NAME></NAME>
+                  <DIRECTION>IN</DIRECTION>
+                  <TYPE-TREF TYPE="EA-NUMERICAL">/DataTypesPackage/MyFloatDatatype</TYPE-TREF>
+                </FUNCTION-FLOW-PORT>
+              </PORTS>
+              <HARDWARE-COMPONENT-REF TYPE="SENSOR">/DesignLevelElements/HW/HW_Encoder</HARDWARE-COMPONENT-REF>
+            </HARDWARE-FUNCTION-TYPE>
+            <FUNCTION-CLIENT-SERVER-INTERFACE>
+              <SHORT-NAME>diagnosticsInterface</SHORT-NAME>
+              <NAME>diagnosticsInterface</NAME>
+            </FUNCTION-CLIENT-SERVER-INTERFACE>
+          </ELEMENTS>
+        </EA-PACKAGE>
+      </SUB-PACKAGES>
+    </EA-PACKAGE>
+    <EA-PACKAGE UUID="">
+      <SHORT-NAME>Copyright</SHORT-NAME>
+      <OWNED-COMMENTS>
+        <COMMENT>
+Copyright (c) 2012, Volvo Technology AB
+All rights reserved.
+Redistribution and use of this material (model, software and documentation), with or without modification, are permitted provided that the following conditions are met:
+Redistributions must retain the above copyright notice and this list of conditions. 
+The material is intended for research purposes only. Modifications representing refinement and extension are encouraged. Volvo Technology shall have access to such refinements.
+</COMMENT>
+      </OWNED-COMMENTS>
+    </EA-PACKAGE>
+  </TOP-LEVEL-PACKAGES>
+</EAXML>

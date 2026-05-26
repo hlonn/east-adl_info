@@ -1,0 +1,60 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>BehaviorContraintsTargetAssocation</title>
+<link href="../../../../css/ea.css" rel="stylesheet" type="text/css" />
+<script>
+function initPage(src) {	
+	if(parent==this&&(this.location+"").indexOf('EARoot')!=-1)
+		document.location=(this.location+"").substring(0,(this.location+"").indexOf('EARoot'))+"index"+(this.location+"").substring((this.location+"").lastIndexOf('.'))+"?goto="+((this.location+"").substring((this.location+"").indexOf('EARoot')+7,(this.location+"").lastIndexOf('.')).replace(/\//g,':').replace(/EA/g,""));
+	else
+		parent.initPage(src);
+}
+
+function nameClassifier(name, separator)
+{
+  var str = name;
+  var classifierName;
+  var node = document.getElementById('name_classifier');
+  if(node != null)
+  {
+    classifierName = node.innerHTML;
+  }
+  if(classifierName != "")
+  {
+   str += separator + classifierName;
+  }
+  
+  return str;
+}
+</script>
+</head>
+<body onload="initPage(this);" class="Content">
+<div class="PageBody">
+	
+<img src="EA419.png" usemap="#EA419" border="0" />
+
+<MAP NAME="EA419">
+<area shape="rect" coords="115,480,300,556" href="../../EA1/EA5/EA87.html" target="_self">
+<area shape="rect" coords="790,432,970,508" href="../../EA1/EA5/EA88.html" target="_self">
+<area shape="rect" coords="436,0,606,515" href="EA422.html" target="_self">
+<area shape="rect" coords="790,338,975,410" href="../../EA7/EA2/EA300.html" target="_self">
+<area shape="rect" coords="167,134,310,209" href="EA430.html" target="_self">
+<area shape="rect" coords="10,383,201,450" href="../../EA7/EA2/EA299.html" target="_self">
+<area shape="rect" coords="288,373,417,449" href="../../EA1/EA4/EA67.html" target="_self">
+<area shape="rect" coords="16,261,385,327" href="EA429.html" target="_self">
+<area shape="rect" coords="790,16,975,104" href="../../EA1/EA4/EA68.html" target="_self">
+<area shape="rect" coords="42,26,252,106" href="../../EA1/EA3/EA45.html" target="_self">
+<area shape="rect" coords="790,185,995,254" href="../../EA3/EA121.html" target="_self">
+<area shape="rect" coords="790,259,975,331" href="../../EA3/EA123.html" target="_self">
+<area shape="rect" coords="790,116,975,177" href="../../EA3/EA119.html" target="_self">
+</MAP>
+
+	<div class="ObjectTitle">BehaviorContraintsTargetAssocation : Class diagram</div>
+	<div class="ObjectDetailsNotes">Diagram for dependencies of BehaviorConstraints.</div>
+
+</div>
+ 
+</body>
+</html>

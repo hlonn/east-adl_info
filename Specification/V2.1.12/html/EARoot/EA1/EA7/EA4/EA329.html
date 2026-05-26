@@ -1,0 +1,54 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>SafetyCase</title>
+<link href="../../../../css/ea.css" rel="stylesheet" type="text/css" />
+<script>
+function initPage(src) {	
+	if(parent==this&&(this.location+"").indexOf('EARoot')!=-1)
+		document.location=(this.location+"").substring(0,(this.location+"").indexOf('EARoot'))+"index"+(this.location+"").substring((this.location+"").lastIndexOf('.'))+"?goto="+((this.location+"").substring((this.location+"").indexOf('EARoot')+7,(this.location+"").lastIndexOf('.')).replace(/\//g,':').replace(/EA/g,""));
+	else
+		parent.initPage(src);
+}
+
+function nameClassifier(name, separator)
+{
+  var str = name;
+  var classifierName;
+  var node = document.getElementById('name_classifier');
+  if(node != null)
+  {
+    classifierName = node.innerHTML;
+  }
+  if(classifierName != "")
+  {
+   str += separator + classifierName;
+  }
+  
+  return str;
+}
+</script>
+</head>
+<body onload="initPage(this);" class="Content">
+<div class="PageBody">
+	
+<img src="EA330.png" usemap="#EA330" border="0" />
+
+<MAP NAME="EA330">
+<area shape="rect" coords="660,164,845,285" href="../../EA9/EA1/EA367.html" target="_self">
+<area shape="rect" coords="236,355,386,407" href="../../EA9/EA1/EA364.html" target="_self">
+<area shape="rect" coords="656,441,799,513" href="../../EA9/EA1/EA369.html" target="_self">
+<area shape="rect" coords="652,10,795,110" href="EA333.html" target="_self">
+<area shape="rect" coords="414,203,522,292" href="EA331.html" target="_self">
+<area shape="rect" coords="93,163,210,293" href="EA335.html" target="_self">
+<area shape="rect" coords="26,455,492,501" href="EA332.html" target="_self">
+<area shape="rect" coords="10,14,487,84" href="EA334.html" target="_self">
+</MAP>
+
+	<div class="ObjectTitle">SafetyCase : Class diagram</div>
+	
+</div>
+ 
+</body>
+</html>

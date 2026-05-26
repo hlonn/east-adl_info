@@ -1,0 +1,2 @@
+tocTab[tocTab.length] = new Array("0.7.1.1:1", "", "FaultFailure", "EARoot/EA7/EA1/EA1/EA314.htm", "175.png", "43", "0", "", "Logical diagram0","{992C7D63-6BDE-438b-8486-F84A2618C09C}");
+tocTab[tocTab.length] = new Array("0.7.1.1:2", "", "«instanceRef» FaultFailure_anomaly", "EARoot/EA7/EA1/EA1/EA317.htm", "5.png", "E203", "0", "", "Class0","{042B0060-F0E5-4d31-91B6-097F4166BBFB}");

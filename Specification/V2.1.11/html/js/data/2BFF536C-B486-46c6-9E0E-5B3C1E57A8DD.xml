@@ -1,0 +1,13 @@
+tocTab[tocTab.length] = new Array("0.1.9.2:1", "", "Datatypes", "EARoot/EA1/EA9/EA2/EA375.html", "175.png", "1299932179", "0", "", "Logical diagram0","{0FC46AED-6D24-448f-87D6-3A26E430C557}");
+tocTab[tocTab.length] = new Array("0.1.9.2:2", "", "ArrayDatatype", "EARoot/EA1/EA9/EA2/EA377.html", "5.png", "1358253475", "0", "", "Class0","{7D607C58-8A67-4b3a-82C7-1268A035D1E1}");
+tocTab[tocTab.length] = new Array("0.1.9.2:3", "", "Quantity", "EARoot/EA1/EA9/EA2/EA378.html", "5.png", "-807264952", "0", "", "Class0","{9A214F41-622B-474d-9FD8-133338E36FBF}");
+tocTab[tocTab.length] = new Array("0.1.9.2:4", "", "RangeableValueType", "EARoot/EA1/EA9/EA2/EA379.html", "5.png", "1754602941", "0", "", "Class0","{F91A2609-CAE8-45ee-B554-475516D6AA50}");
+tocTab[tocTab.length] = new Array("0.1.9.2:5", "", "Unit", "EARoot/EA1/EA9/EA2/EA380.html", "5.png", "854315018", "0", "", "Class0","{E09D0995-9F42-4d54-AD8D-3FC95579FEAE}");
+tocTab[tocTab.length] = new Array("0.1.9.2:6", "", "CompositeDatatype", "EARoot/EA1/EA9/EA2/EA381.html", "5.png", "-2009384968", "0", "", "Class0","{0E778F31-4152-4ce5-B51E-104870A55EDC}");
+tocTab[tocTab.length] = new Array("0.1.9.2:7", "", "EABoolean", "EARoot/EA1/EA9/EA2/EA382.html", "5.png", "1463911647", "0", "", "Class0","{8DE10996-BEC1-44e0-94E3-CB124D2A694C}");
+tocTab[tocTab.length] = new Array("0.1.9.2:8", "", "«atpType» EADatatype", "EARoot/EA1/EA9/EA2/EA383.html", "5.png", "1060237619", "0", "", "Class0","{01E487F6-8AE2-4620-A617-B482404D8FFE}");
+tocTab[tocTab.length] = new Array("0.1.9.2:9", "", "«atpPrototype» EADatatypePrototype", "EARoot/EA1/EA9/EA2/EA384.html", "5.png", "1286710937", "0", "", "Class0","{193FFECB-A63A-4e69-893D-78F409864CB6}");
+tocTab[tocTab.length] = new Array("0.1.9.2:10", "", "EANumerical", "EARoot/EA1/EA9/EA2/EA385.html", "5.png", "1891668517", "0", "", "Class0","{C3B7BF74-6A76-4a54-994D-79812BADB92B}");
+tocTab[tocTab.length] = new Array("0.1.9.2:11", "", "EAString", "EARoot/EA1/EA9/EA2/EA386.html", "5.png", "1701244546", "0", "", "Class0","{C3F56F1F-F3EE-44a2-BA35-C6B0FBC88EBF}");
+tocTab[tocTab.length] = new Array("0.1.9.2:12", "", "Enumeration", "EARoot/EA1/EA9/EA2/EA387.html", "5.png", "-2144878874", "0", "", "Class0","{1C38542B-750C-400a-84E6-ED07357E8D81}");
+tocTab[tocTab.length] = new Array("0.1.9.2:13", "", "EnumerationLiteral", "EARoot/EA1/EA9/EA2/EA388.html", "5.png", "1312752791", "0", "", "Class0","{C988DA98-DE18-4178-AAD3-0D95CF706E25}");

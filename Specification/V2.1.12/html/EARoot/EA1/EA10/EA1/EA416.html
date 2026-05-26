@@ -1,0 +1,54 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>BehaviorConstraintsInternalStructure</title>
+<link href="../../../../css/ea.css" rel="stylesheet" type="text/css" />
+<script>
+function initPage(src) {	
+	if(parent==this&&(this.location+"").indexOf('EARoot')!=-1)
+		document.location=(this.location+"").substring(0,(this.location+"").indexOf('EARoot'))+"index"+(this.location+"").substring((this.location+"").lastIndexOf('.'))+"?goto="+((this.location+"").substring((this.location+"").indexOf('EARoot')+7,(this.location+"").lastIndexOf('.')).replace(/\//g,':').replace(/EA/g,""));
+	else
+		parent.initPage(src);
+}
+
+function nameClassifier(name, separator)
+{
+  var str = name;
+  var classifierName;
+  var node = document.getElementById('name_classifier');
+  if(node != null)
+  {
+    classifierName = node.innerHTML;
+  }
+  if(classifierName != "")
+  {
+   str += separator + classifierName;
+  }
+  
+  return str;
+}
+</script>
+</head>
+<body onload="initPage(this);" class="Content">
+<div class="PageBody">
+	
+<img src="EA417.png" usemap="#EA417" border="0" />
+
+<MAP NAME="EA417">
+<area shape="rect" coords="574,15,810,70" href="EA427.html" target="_self">
+<area shape="rect" coords="166,10,332,62" href="EA428.html" target="_self">
+<area shape="rect" coords="653,109,802,203" href="EA429.html" target="_self">
+<area shape="rect" coords="196,258,356,317" href="./EA4/EA465.html" target="_self">
+<area shape="rect" coords="71,107,535,202" href="EA430.html" target="_self">
+<area shape="rect" coords="373,258,533,316" href="./EA3/EA451.html" target="_self">
+<area shape="rect" coords="10,258,180,317" href="./EA2/EA446.html" target="_self">
+</MAP>
+
+	<div class="ObjectTitle">BehaviorConstraintsInternalStructure : Class diagram</div>
+	<div class="ObjectDetailsNotes">Diagram for organization in BehaviorConstraints.</div>
+
+</div>
+ 
+</body>
+</html>

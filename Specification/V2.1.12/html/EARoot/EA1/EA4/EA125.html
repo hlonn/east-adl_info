@@ -1,0 +1,53 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>VariabilityElementsOrganization</title>
+<link href="../../../css/ea.css" rel="stylesheet" type="text/css" />
+<script>
+function initPage(src) {	
+	if(parent==this&&(this.location+"").indexOf('EARoot')!=-1)
+		document.location=(this.location+"").substring(0,(this.location+"").indexOf('EARoot'))+"index"+(this.location+"").substring((this.location+"").lastIndexOf('.'))+"?goto="+((this.location+"").substring((this.location+"").indexOf('EARoot')+7,(this.location+"").lastIndexOf('.')).replace(/\//g,':').replace(/EA/g,""));
+	else
+		parent.initPage(src);
+}
+
+function nameClassifier(name, separator)
+{
+  var str = name;
+  var classifierName;
+  var node = document.getElementById('name_classifier');
+  if(node != null)
+  {
+    classifierName = node.innerHTML;
+  }
+  if(classifierName != "")
+  {
+   str += separator + classifierName;
+  }
+  
+  return str;
+}
+</script>
+</head>
+<body onload="initPage(this);" class="Content">
+<div class="PageBody">
+	
+<img src="EA126.png" usemap="#EA126" border="0" />
+
+<MAP NAME="EA126">
+<area shape="rect" coords="10,18,221,88" href="EA145.html" target="_self">
+<area shape="rect" coords="461,358,611,408" href="EA137.html" target="_self">
+<area shape="rect" coords="385,10,647,138" href="../EA1/EA2/EA38.html" target="_self">
+<area shape="rect" coords="366,236,499,306" href="EA131.html" target="_self">
+<area shape="rect" coords="81,365,205,418" href="EA143.html" target="_self">
+<area shape="rect" coords="27,168,235,303" href="EA142.html" target="_self">
+</MAP>
+
+	<div class="ObjectTitle">VariabilityElementsOrganization : Class diagram</div>
+	<div class="ObjectDetailsNotes">Diagram depicting the organization of variability modeling elements.</div>
+
+</div>
+ 
+</body>
+</html>

@@ -1,0 +1,5 @@
+menu-item: "Home" "/index.html" true
+menu-item: "Specification" "/Specification.html" true
+menu-item: "Tooling" "/Tooling.html" true
+menu-item: "Resources" "/Resources.html" true
+menu-item: "Membership" "/Membership.html" true

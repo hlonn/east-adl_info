@@ -1,0 +1,27 @@
+Existerande 'index_new.html' omdöpt till 'index_new.html-backup-2013-May-22th-12.04.html'.
+
+Skapar mapp '/.ilosoft'
+Skapar mapp '/.ilosoft/project'
+Skapar mapp '/.ilosoft/menu'
+Skapar mapp '/.ilosoft/menutemplate'
+Skapar mapp '/.ilosoft/uninstall'
+Skapar mapp '/.ilosoft/configuration'
+Skapar mapp '/images/hi-tech-car'
+Skapar fil '/.ilosoft/.htaccess'
+'top-corner.gif' kopierad till '/images/hi-tech-car/'.
+'top.jpg' kopierad till '/images/hi-tech-car/'.
+'pic6.jpg' kopierad till '/images/hi-tech-car/'.
+'pic5.jpg' kopierad till '/images/hi-tech-car/'.
+'pic4.jpg' kopierad till '/images/hi-tech-car/'.
+'pic3.jpg' kopierad till '/images/hi-tech-car/'.
+'pic2.jpg' kopierad till '/images/hi-tech-car/'.
+'pic1.jpg' kopierad till '/images/hi-tech-car/'.
+'eu.gif' kopierad till '/images/hi-tech-car/'.
+'dots.gif' kopierad till '/images/hi-tech-car/'.
+
+Menymall skapad.
+Menystruktur skapad.
+'index_new.html' skapad.
+
+Installationen slutfördes korrekt.
+

@@ -1,0 +1,182 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>HardwareModeling</title>
+<link href="../../../../css/ea.css" rel="stylesheet" type="text/css" />
+<script language="JavaScript" src="../../../../js/displayToc.js" type="text/javascript"></script>
+<script>
+
+  function switchProjectProperties() {
+			if (document.getElementById("proj00").style.display == "none") {
+				document.getElementById("proj00").style.display = "revert";
+				document.getElementById("proj01").style.display = "revert";
+				document.getElementById("proj02").style.display = "revert";
+				document.getElementById("proj03").style.display = "revert";
+				document.getElementById("proj04").style.display = "revert";
+				document.getElementById("proj05").style.display = "revert";
+			} else {
+				document.getElementById("proj00").style.display = "none";
+				document.getElementById("proj01").style.display = "none";
+				document.getElementById("proj02").style.display = "none";
+				document.getElementById("proj03").style.display = "none";
+				document.getElementById("proj04").style.display = "none";
+				document.getElementById("proj05").style.display = "none";
+			}
+}
+
+		function switchAdvancedProperties(){
+
+			if (document.getElementById("adv00").style.display == "none") {;
+				document.getElementById("adv00").style.display = "revert";
+				document.getElementById("adv01").style.display = "revert";
+			} else {
+				document.getElementById("adv00").style.display = "none";
+				document.getElementById("adv01").style.display = "none";
+			}
+		}
+		function initPage()
+        {			
+			var divs = document.getElementsByClassName("ObjectDetailsNotes");
+			for (var j = 0; j < divs.length; j++) {
+				var tmpStr = divs[j].innerHTML;
+				tmpStr = tmpStr.replace(/#gt;/g, "&gt;");
+				tmpStr = tmpStr.replace(/#lt;/g, "&lt;");
+
+				tmpStr = tmpStr.replace(/&gt;/g, ">");
+				tmpStr = tmpStr.replace(/&lt;/g, "<");
+
+				divs[j].innerHTML = tmpStr;
+			}
+
+            if (document.getElementById('TableGroup') != null)
+            {
+                toggleItem(document.getElementById('TableGroup').getElementsByTagName('li')[0].id.replace("Title", ""));
+            }
+
+        }
+</script>
+<style>
+
+</style>
+</head>
+<body onload="initPage();">
+<div class="section group" >
+
+		<div class="col span_2_of_2 header_frame">
+			<h1> HardwareModeling </h1>
+			<!-- <img class="header_image" src="../../../../images/EAST-ADL.jpg" align="right" alt="Header Image" />-->
+			<img class="header_image" src="../../../../images/EAST-ADL.jpg" align="right" alt="Header Image" />
+		</div>
+		<div class="col span_2_of_2 breadcrumb_frame">
+			<p><a href="../../../../index.htm">Model</a> / <a href="../../EA1.htm">EAST-ADL</a> / <a href="../EA3.htm">Structure</a> / <a href="EA73.htm">HardwareModeling</a> / <a href="EA71.htm">HardwareModeling</a></p>
+		</div>
+			
+		<table class="contentmaintable">
+			<!-- <tfoot>
+				<tr>
+					<td>foot1</td>
+					<td>foot2</td>
+				</tr>
+			</tfoot> -->
+			<tbody>
+				<tr>
+					<td class="indexcell">
+						<div class="projectBrowserTitle">Content: </div>
+						<ul>
+<li><img src="../../../../images/4.png" alt="Package"/> <a href="./EA1/EA97.htm">_instanceRef</a></li>
+<li><img src="../../../../images/175.png" alt="Diagram"/> <a href="EA71.htm">HardwareModeling</a></li>
+<li><img src="../../../../images/5.png" alt="Class"/> <a href="EA75.htm">Actuator</a></li>
+<li><img src="../../../../images/5.png" alt="Class"/> <a href="EA76.htm">CommunicationHardwarePin</a></li>
+<li><img src="../../../../images/5.png" alt="Class"/> <a href="EA77.htm">ElectricalComponent</a></li>
+<li><img src="../../../../images/5.png" alt="Class"/> <a href="EA79.htm">HardwareComponentPrototype</a></li>
+<li><img src="../../../../images/5.png" alt="Class"/> <a href="EA80.htm">HardwareComponentType</a></li>
+<li><img src="../../../../images/5.png" alt="Class"/> <a href="EA81.htm">HardwareConnector</a></li>
+<li><img src="../../../../images/5.png" alt="Class"/> <a href="EA82.htm">HardwarePin</a></li>
+<li><img src="../../../../images/5.png" alt="Class"/> <a href="EA83.htm">HardwarePort</a></li>
+<li><img src="../../../../images/5.png" alt="Class"/> <a href="EA84.htm">HardwarePortConnector</a></li>
+<li><img src="../../../../images/5.png" alt="Class"/> <a href="EA85.htm">IOHardwarePin</a></li>
+<li><img src="../../../../images/5.png" alt="Class"/> <a href="EA87.htm">LogicalPortConnector</a></li>
+<li><img src="../../../../images/5.png" alt="Class"/> <a href="EA88.htm">Node</a></li>
+<li><img src="../../../../images/5.png" alt="Class"/> <a href="EA89.htm">PortConnector</a></li>
+<li><img src="../../../../images/5.png" alt="Class"/> <a href="EA90.htm">PowerHardwarePin</a></li>
+<li><img src="../../../../images/5.png" alt="Class"/> <a href="EA91.htm">Sensor</a></li>
+<li><img src="../../../../images/5.png" alt="Class"/> <a href="EA92.htm">AllocationTarget</a></li>
+<li><img src="../../../../images/247.png" alt="Class"/> <a href="EA78.htm">HardwareBusKind</a></li>
+<li><img src="../../../../images/247.png" alt="Class"/> <a href="EA86.htm">IOHardwarePinKind</a></li>
+</ul>
+
+					</td>
+					<td class="contentcell"><div class="PageBody">
+	<div class="diagram_image"> 
+<img src="EA72.png" usemap="#EA72" border="0" />
+
+<MAP NAME="EA72">
+<area shape="rect" coords="509,372,668,460" href="EA84.htm" target="_self">
+<area shape="rect" coords="690,372,849,460" href="EA87.htm" target="_self">
+<area shape="rect" coords="580,196,739,284" href="EA89.htm" target="_self">
+<area shape="rect" coords="1026,151,1143,230" href="EA83.htm" target="_self">
+<area shape="rect" coords="1237,305,1340,420" href="../EA4/EA48.htm" target="_self">
+<area shape="rect" coords="1213,183,1365,296" href="EA78.htm" target="_self">
+<area shape="rect" coords="701,24,824,82" href="../EA4/EA40.htm" target="_self">
+<area shape="rect" coords="935,24,1038,135" href="../EA4/EA50.htm" target="_self">
+<area shape="rect" coords="512,10,632,66" href="../EA4/EA59.htm" target="_self">
+<area shape="rect" coords="1235,432,1342,545" href="EA86.htm" target="_self">
+<area shape="rect" coords="703,91,824,138" href="EA92.htm" target="_self">
+<area shape="rect" coords="27,17,351,424" href="EA80.htm" target="_self">
+<area shape="rect" coords="512,76,665,136" href="EA79.htm" target="_self">
+<area shape="rect" coords="24,517,179,589" href="EA88.htm" target="_self">
+<area shape="rect" coords="640,557,787,632" href="EA81.htm" target="_self">
+<area shape="rect" coords="1073,516,1225,552" href="EA76.htm" target="_self">
+<area shape="rect" coords="1061,470,1169,507" href="EA90.htm" target="_self">
+<area shape="rect" coords="877,470,1026,519" href="EA85.htm" target="_self">
+<area shape="rect" coords="965,312,1204,413" href="EA82.htm" target="_self">
+<area shape="rect" coords="277,523,418,584" href="EA77.htm" target="_self">
+<area shape="rect" coords="187,460,277,498" href="EA75.htm" target="_self">
+<area shape="rect" coords="88,460,178,500" href="EA91.htm" target="_self">
+</MAP>
+ </div>
+	<div class="ObjectTitle">HardwareModeling : Class diagram</div>
+	<table border="0" cellpadding="0" cellspacing="0" class="ObjectDetails">
+		<tr>
+			<td width="15%" class="ObjectDetailsTopic">Created:</td>
+			<td width="85%" class="ObjectDetailsValue">02.10.2007 12:31:09</td>
+		</tr>
+		<tr>
+			<td width="15%" class="ObjectDetailsTopic">Modified:</td>
+			<td width="85%" class="ObjectDetailsValue">22.03.2023 16:11:42</td>
+		</tr>
+		<tr style="padding-top: 10px;">
+			<td width="15%" class="ObjectDetailsTopic"><button onclick="switchProjectProperties()"><img src="../../../../images/plus03.gif" align="absmiddle" id="proj" /></button>Project:</td>
+			<td width="85%" class="ObjectDetailsValue"></td>			
+		</tr>
+		<tr id="proj00" style="display: none;">
+			<td width="15%" class="ObjectDetailsTopic" style="padding-left: 18px;">Author:</td>
+			<td width="85%" class="ObjectDetailsValue">yt31145</td>
+		</tr>
+		<tr id="proj01" style="display: none;">
+			<td width="15%" class="ObjectDetailsTopic" style="padding-left: 18px;">Version:</td>
+			<td width="85%" class="ObjectDetailsValue">1.0</td>
+		</tr>
+		<tr>
+			<td width="15%" class="ObjectDetailsTopic"><button onclick="switchAdvancedProperties()"><img src="../../../../images/plus03.gif" align="absmiddle" id="adv" /></button>Advanced:</td>
+			<td width="85%" class="ObjectDetailsValue"></td>			
+		</tr>
+		<tr id="adv00" style="display: none;">
+			<td width="15%" class="ObjectDetailsTopic" style="padding-left: 18px;">ID:</td>
+			<td width="85%" class="ObjectDetailsValue">{A00DBD16-FDE8-4f48-AFD4-FE2CD38F1528}</td>
+		</tr>
+	</table>
+	<div class="ObjectDetailsNotes">Diagram for HardwareModeling.&lt;br/&gt;</div>
+
+</div>
+
+ </td>
+				</tr>
+			</tbody>
+		</table>
+		
+</div>
+</body>
+</html>
+

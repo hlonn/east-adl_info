@@ -1,0 +1,90 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>FunctionPort</title>
+<link href="../../../../css/ea.css" rel="stylesheet" type="text/css" />
+<script>
+function initPage(src) {	
+	if(parent==this&&(this.location+"").indexOf('EARoot')!=-1)
+		document.location=(this.location+"").substring(0,(this.location+"").indexOf('EARoot'))+"index"+(this.location+"").substring((this.location+"").lastIndexOf('.'))+"?goto="+((this.location+"").substring((this.location+"").indexOf('EARoot')+7,(this.location+"").lastIndexOf('.')).replace(/\//g,':').replace(/EA/g,""));
+	else
+		parent.initPage(src);
+}
+
+function nameClassifier(name, separator)
+{
+  var str = name;
+  var classifierName;
+  var node = document.getElementById('name_classifier');
+  if(node != null)
+  {
+    classifierName = node.innerHTML;
+  }
+  if(classifierName != "")
+  {
+   str += separator + classifierName;
+  }
+  
+  return str;
+}
+</script>
+</head>
+<body onload="initPage(this);" class="Content">
+<div class="PageBody">
+	
+<img src="EA48.png" usemap="#EA48" border="0" />
+
+<MAP NAME="EA48">
+<area shape="rect" coords="303,353,405,404" href="../../EA9/EA2/EA381.html" target="_self">
+<area shape="rect" coords="306,252,408,290" href="EA67.html" target="_self">
+<area shape="rect" coords="44,10,259,98" href="EA69.html" target="_self">
+<area shape="rect" coords="249,468,461,538" href="../../EA9/EA2/EA384.html" target="_self">
+<area shape="rect" coords="593,459,683,548" href="EA72.html" target="_self">
+<area shape="rect" coords="39,343,174,413" href="../../EA9/EA2/EA383.html" target="_self">
+<area shape="rect" coords="585,117,675,204" href="EA56.html" target="_self">
+<area shape="rect" coords="42,107,132,207" href="EA59.html" target="_self">
+<area shape="rect" coords="260,148,389,218" href="EA66.html" target="_self">
+<area shape="rect" coords="10,225,211,286" href="EA65.html" target="_self">
+<area shape="rect" coords="532,233,728,292" href="EA63.html" target="_self">
+<area shape="rect" coords="388,25,495,73" href="EA73.html" target="_self">
+<area shape="rect" coords="567,342,722,412" href="EA62.html" target="_self">
+</MAP>
+
+	<div class="ObjectTitle">FunctionPort : Class diagram</div>
+	<table border="0" cellpadding="0" cellspacing="0" class="ObjectDetails">
+		<tr>
+			<td width="15%" class="ObjectDetailsTopic">Created:</td>
+			<td width="85%" class="ObjectDetailsValue">2010-04-30 09:32:26</td>
+		</tr>
+		<tr>
+			<td width="15%" class="ObjectDetailsTopic">Modified:</td>
+			<td width="85%" class="ObjectDetailsValue">2013-02-25 16:08:53</td>
+		</tr>
+		<tr style="padding-top: 10px;">
+			<td width="15%" class="ObjectDetailsTopic"><img src="../../../../images/plus03.gif" align="absmiddle" id="proj" onclick="parent.toggleData(this.id)" />Project:</td>
+			<td width="85%" class="ObjectDetailsValue"></td>			
+		</tr>
+		<tr id="proj00" style="display: none;">
+			<td width="15%" class="ObjectDetailsTopic" style="padding-left: 18px;">Author:</td>
+			<td width="85%" class="ObjectDetailsValue">moreiser</td>
+		</tr>
+		<tr id="proj01" style="display: none;">
+			<td width="15%" class="ObjectDetailsTopic" style="padding-left: 18px;">Version:</td>
+			<td width="85%" class="ObjectDetailsValue">1.0</td>
+		</tr>
+		<tr>
+			<td width="15%" class="ObjectDetailsTopic"><img src="../../../../images/plus03.gif" align="absmiddle" id="adv" onclick="parent.toggleData(this.id)" />Advanced:</td>
+			<td width="85%" class="ObjectDetailsValue"></td>			
+		</tr>
+		<tr id="adv00" style="display: none;">
+			<td width="15%" class="ObjectDetailsTopic" style="padding-left: 18px;">ID:</td>
+			<td width="85%" class="ObjectDetailsValue">{0D62F579-3414-4b41-942D-DC528E9F014A}</td>
+		</tr>
+	</table>
+	<div class="ObjectDetailsNotes">Diagram for FunctionPorts and their respective typing.</div>
+
+</div>
+ 
+</body>
+</html>

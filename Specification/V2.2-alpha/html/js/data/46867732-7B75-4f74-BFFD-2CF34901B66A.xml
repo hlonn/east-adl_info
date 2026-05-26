@@ -1,0 +1,5 @@
+tocTab[tocTab.length] = new Array("0.9.1", "1", "Elements", "EARoot/EA9/EA1/EA383.htm", "4.png", "", "", "{BFA2BC68-133B-4ce7-8045-9F2DB202EF7F}", "Package");
+tocTab[tocTab.length] = new Array("0.9.2", "1", "Datatypes", "EARoot/EA9/EA2/EA408.htm", "4.png", "", "", "{2BFF536C-B486-46c6-9E0E-5B3C1E57A8DD}", "Package");
+tocTab[tocTab.length] = new Array("0.9.3", "1", "Values", "EARoot/EA9/EA3/EA423.htm", "4.png", "", "", "{F727FE65-AF87-471a-811F-F56EE10B3DCA}", "Package");
+tocTab[tocTab.length] = new Array("0.9.4", "1", "UserAttributes", "EARoot/EA9/EA4/EA434.htm", "4.png", "", "", "{54340E2A-E3D3-49c1-87F2-762AB6043A28}", "Package");
+tocTab[tocTab.length] = new Array("0.9.5", "1", "PrimitiveTypes", "EARoot/EA9/EA5/EA440.htm", "4.png", "", "", "{4F6E59ED-2E56-4ac6-A23A-239FD6AFA3DA}", "Package");

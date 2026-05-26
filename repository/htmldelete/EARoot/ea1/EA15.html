@@ -1,0 +1,160 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>Dependability</title>
+<link href="../../css/ea.css" rel="stylesheet" type="text/css" />
+<script>
+function initPage(src) {	
+	if(parent==this&&(this.location+"").indexOf('EARoot')!=-1)
+		document.location=(this.location+"").substring(0,(this.location+"").indexOf('EARoot'))+"index"+(this.location+"").substring((this.location+"").lastIndexOf('.'))+"?goto="+((this.location+"").substring((this.location+"").indexOf('EARoot')+7,(this.location+"").lastIndexOf('.')).replace(/\//g,':').replace(/EA/g,""));
+	else
+		parent.initPage(src);
+}
+
+function nameClassifier(name, separator)
+{
+  var str = name;
+  var classifierName;
+  var node = document.getElementById('name_classifier');
+  if(node != null)
+  {
+    classifierName = node.innerHTML;
+  }
+  if(classifierName != "")
+  {
+   str += separator + classifierName;
+  }
+  
+  return str;
+}
+</script>
+</head>
+<body onload="initPage(this);" class="Content">
+<div class="pageHeader"></div>
+<div class="PageBody">
+	<div id="name_classifier" style="display: none;"></div>
+	<span class="ObjectTitle"><script type="text/javascript">document.write(nameClassifier("Dependability", " : "))</script>  : Public   Package</span>
+	<table border="0" cellpadding="0" cellspacing="0" class="ObjectDetails">
+		<tr>
+			<td width="15%" class="ObjectDetailsTopic">Created:</td>
+			<td width="85%" class="ObjectDetailsValue">2009-03-10 09:53:13</td>
+		</tr>
+		<tr>
+			<td class="ObjectDetailsTopic">Modified:</td>
+			<td class="ObjectDetailsValue">2012-12-21 15:10:47</td>
+		</tr>
+		<tr style="height: 10px"><td colspan="2"></td></tr>
+		<tr>
+			<td class="ObjectDetailsTopic"><img src="../../images/plus03.gif" align="absmiddle" id="proj" onclick="parent.toggleData(this.id)" />Project:</td>
+			<td class="ObjectDetailsValue"></td>
+		</tr>
+		<tr id="proj00" style="display: none;">
+			<td class="ObjectDetailsTopic" style="padding-left: 18px;">Author:</td>
+			<td class="ObjectDetailsValue"></td>
+		</tr>
+		<tr id="proj01" style="display: none;">
+			<td class="ObjectDetailsTopic" style="padding-left: 18px;">Version:</td>
+			<td class="ObjectDetailsValue">1.0</td>
+		</tr>
+		<tr id="proj02" style="display: none;">
+			<td class="ObjectDetailsTopic" style="padding-left: 18px;">Phase:</td>
+			<td class="ObjectDetailsValue">1.0</td>
+		</tr>
+		<tr id="proj03" style="display: none;">
+			<td class="ObjectDetailsTopic" style="padding-left: 18px;">Status:</td>
+			<td class="ObjectDetailsValue">Proposed</td>
+		</tr>
+		<tr id="proj04" style="display: none;">
+			<td class="ObjectDetailsTopic" style="padding-left: 18px;">Complexity:</td>
+			<td class="ObjectDetailsValue">Easy</td>
+		</tr>
+		<tr id="proj05" style="display: none;">
+			<td class="ObjectDetailsTopic" style="padding-left: 18px;">Difficulty:</td>
+			<td class="ObjectDetailsValue"></td>
+		</tr>
+		<tr id="proj06" style="display: none;">
+			<td class="ObjectDetailsTopic" style="padding-left: 18px;">Priority:</td>
+			<td class="ObjectDetailsValue"></td>
+		</tr>
+		<tr id="proj05" style="display: none;">
+			<td class="ObjectDetailsTopic" style="padding-left: 18px;">Multiplicity:</td>
+			<td class="ObjectDetailsValue"></td>
+		</tr>
+		<tr>
+			<td class="ObjectDetailsTopic"><img src="../../images/plus03.gif" align="absmiddle" id="adv" onclick="parent.toggleData(this.id)" />Advanced:</td>
+			<td class="ObjectDetailsValue"></td>
+		</tr>
+		<tr id="adv00" style="display: none;">
+			<td class="ObjectDetailsTopic" style="padding-left: 18px;">UUID:</td>
+			<td class="ObjectDetailsValue">{BD88197F-ABC6-408a-9DD6-E69DAB7630FE}</td>
+		</tr>
+		<tr id="adv01" style="display: none;">
+			<td class="ObjectDetailsTopic" style="padding-left: 18px;">Appears In:</td>
+			<td class="ObjectDetailsValue"><a href="EA6.html">PackageDependencies</a>, <a href="EA4.html">DomainModel</a></td>
+		</tr>
+	</table>
+	<div class="ObjectDetailsNotes">Dependability of a system is the system&#39;s ability to ensure service failures are at a level of frequency and severity that is acceptable. Dependability includes several aspects, namely Availability, Reliability, Safety, Integrity and Maintainability. The Dependability package includes support for defining and classifying safety requirements through preliminary Hazard Analysis Risk Assessment, tracing and categorizing safety requirements according to their role in the safety life-cycle, formalizing safety requirements using safety constraints, formalizing and assessing fault propagation through error models, and organizing evidence of safety in a Safety Case.&lt;br /&gt;&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;The support for safety is designed to support the automotive standard for Functional Safety, ISO/DIS 26262.&lt;br /&gt;&lt;/p&gt;&lt;p&gt;&lt;br /&gt;&lt;/p&gt;&lt;p&gt;FunctionalSafetyConcept	Functional Safety Concept&lt;br /&gt;&lt;/p&gt;&lt;p&gt;FunctionPort	-&lt;br /&gt;&lt;/p&gt;&lt;p&gt;FunctionPrototype	-&lt;br /&gt;&lt;/p&gt;&lt;p&gt;FunctionType	-&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Ground	Indirect: Used to provide a ground in a Safety Case&lt;br /&gt;&lt;/p&gt;&lt;p&gt;HardwareComponentPrototype	-&lt;br /&gt;&lt;/p&gt;&lt;p&gt;HardwareComponentType	-&lt;br /&gt;&lt;/p&gt;&lt;p&gt;HardwarePin	-&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Hazard	Hazard&lt;br /&gt;&lt;/p&gt;&lt;p&gt;HazardousEvent	HazardousEvent&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Identifiable	-&lt;br /&gt;&lt;/p&gt;&lt;p&gt;InternalFaultPrototype	Indirect: Used to declare internal faults of components of the Error Model.&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Item	Item&lt;br /&gt;&lt;/p&gt;&lt;p&gt;LifecycleStageKind	Indirect: Used to define the lifecycle stage of a particular safety case.&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Mode	Used to represent Operating Mode including Safe State, &lt;br /&gt;&lt;/p&gt;&lt;p&gt;OperationalSituation	OperationalSituation&lt;br /&gt;&lt;/p&gt;&lt;p&gt;ProcessFaultPrototype	Indirect: Used to represent process faults in components of an error model. This allows declaration of required development rigor in terms of ASIL through a safety constraint.&lt;br /&gt;&lt;/p&gt;&lt;p&gt;QuantitativeSafetyConstraint	Used to define Failure Rate&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Rationale	Indirect: Used to declare Rationale in a safety case&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Requirement	Used to represent Functional, technical, hardware and software requirements&lt;br /&gt;&lt;/p&gt;&lt;p&gt;RequirementsContainer	Used to organize requirements in a structure&lt;br /&gt;&lt;/p&gt;&lt;p&gt;RequirementsRelationship	Used to relate between requirements &lt;br /&gt;&lt;/p&gt;&lt;p&gt;SafetyCase	Indirect: The safety case can be used to organize the ISO26262 related information showing that the system is safe.&lt;br /&gt;&lt;/p&gt;&lt;p&gt;SafetyConstraint	Used to define the ASIL level on a particular fault or failure&lt;br /&gt;&lt;/p&gt;&lt;p&gt;SafetyGoal	Safety Goal&lt;br /&gt;&lt;/p&gt;&lt;p&gt;SeverityClassKind	Severity enumeration S0, S1, S2 or S3&lt;br /&gt;&lt;/p&gt;&lt;p&gt;SystemModel	-&lt;br /&gt;&lt;/p&gt;&lt;p&gt;TechnicalSafetyConcept	Container element for the Technical Safety Requirements allocated to architectural elements, that together form the Technical Safety Concept&lt;br /&gt;&lt;/p&gt;&lt;p&gt;TraceableSpecification	-&lt;br /&gt;&lt;/p&gt;&lt;p&gt;UseCase	Used in the role Operational Situation for Hazardous event&lt;br /&gt;&lt;/p&gt;&lt;p&gt;Warrant	Indirect: Represents warrant in a safety case&lt;br /&gt;&lt;/p&gt;&lt;p&gt;VehicleFeature	A set of Vehicle Features, realized by architectural elements, makes up the Item &lt;br /&gt;&lt;/p&gt;</div>
+
+	<div class="TableGroup" id="TableGroup">
+		<ul class="ItemTitle">
+			<li onClick="parent.toggleItem('Links');" id="LinksTitle">Other Links</li>
+		</ul>
+		<div class="ItemBody" id="LinksTable">
+			<table align="center" border="0" cellspacing="0" cellpadding="0" class="Table">
+				<tr>
+					<td width="30%" class="TableHeading">Object</td>
+					<td width="15%" class="TableHeading">Type</td>
+					<td width="15%" class="TableHeading">Connection</td>
+					<td width="40%" class="TableHeading">Notes</td>
+				</tr>
+				<tr>
+					<td width="30%" class="TableRow" valign="top"><a href="./EA7/EA280.html">SafetyRequirement</a></td>
+					<td width="15%" class="TableRow" valign="top">Package</td>
+					<td width="15%" class="TableRow" valign="top">Nesting</td>
+					<td width="40%" class="TableRow" valign="top">&nbsp;</td>
+				</tr>
+				<tr>
+					<td width="30%" class="TableRow" valign="top"><a href="./EA7/EA277.html">ErrorModel</a></td>
+					<td width="15%" class="TableRow" valign="top">Package</td>
+					<td width="15%" class="TableRow" valign="top">Nesting</td>
+					<td width="40%" class="TableRow" valign="top">&nbsp;</td>
+				</tr>
+				<tr>
+					<td width="30%" class="TableRow" valign="top"><a href="./EA7/EA281.html">SafetyCase</a></td>
+					<td width="15%" class="TableRow" valign="top">Package</td>
+					<td width="15%" class="TableRow" valign="top">Nesting</td>
+					<td width="40%" class="TableRow" valign="top">&nbsp;</td>
+				</tr>
+				<tr>
+					<td width="30%" class="TableRow" valign="top"><a href="EA14.html">Timing</a></td>
+					<td width="15%" class="TableRow" valign="top">Package</td>
+					<td width="15%" class="TableRow" valign="top">Dependency</td>
+					<td width="40%" class="TableRow" valign="top">&nbsp;</td>
+				</tr>
+				<tr>
+					<td width="30%" class="TableRow" valign="top"><a href="./EA7/EA275.html">SafetyConstraints</a></td>
+					<td width="15%" class="TableRow" valign="top">Package</td>
+					<td width="15%" class="TableRow" valign="top">Nesting</td>
+					<td width="40%" class="TableRow" valign="top">&nbsp;</td>
+				</tr>
+				<tr>
+					<td width="30%" class="TableRow" valign="top"><a href="../EA1.html">EAST-ADL</a></td>
+					<td width="15%" class="TableRow" valign="top">Package</td>
+					<td width="15%" class="TableRow" valign="top">Nesting</td>
+					<td width="40%" class="TableRow" valign="top">&nbsp;</td>
+				</tr>
+				<tr>
+					<td width="30%" class="TableRow" valign="top"><a href="EA13.html">Requirements</a></td>
+					<td width="15%" class="TableRow" valign="top">Package</td>
+					<td width="15%" class="TableRow" valign="top">Dependency</td>
+					<td width="40%" class="TableRow" valign="top">ADLRequirement</td>
+				</tr>
+
+			</table>
+		</div>
+	</div>
+<div class="pageFooter"></div>
+ 
+</body>
+</html>

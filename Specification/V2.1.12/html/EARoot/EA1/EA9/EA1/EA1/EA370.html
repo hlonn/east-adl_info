@@ -1,0 +1,52 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>Realization</title>
+<link href="../../../../../css/ea.css" rel="stylesheet" type="text/css" />
+<script>
+function initPage(src) {	
+	if(parent==this&&(this.location+"").indexOf('EARoot')!=-1)
+		document.location=(this.location+"").substring(0,(this.location+"").indexOf('EARoot'))+"index"+(this.location+"").substring((this.location+"").lastIndexOf('.'))+"?goto="+((this.location+"").substring((this.location+"").indexOf('EARoot')+7,(this.location+"").lastIndexOf('.')).replace(/\//g,':').replace(/EA/g,""));
+	else
+		parent.initPage(src);
+}
+
+function nameClassifier(name, separator)
+{
+  var str = name;
+  var classifierName;
+  var node = document.getElementById('name_classifier');
+  if(node != null)
+  {
+    classifierName = node.innerHTML;
+  }
+  if(classifierName != "")
+  {
+   str += separator + classifierName;
+  }
+  
+  return str;
+}
+</script>
+</head>
+<body onload="initPage(this);" class="Content">
+<div class="PageBody">
+	
+<img src="EA371.png" usemap="#EA371" border="0" />
+
+<MAP NAME="EA371">
+<area shape="rect" coords="464,13,590,186" href="../EA357.html" target="_self">
+<area shape="rect" coords="10,14,100,318" href="../EA365.html" target="_self">
+<area shape="rect" coords="639,10,789,327" href="../EA369.html" target="_self">
+<area shape="rect" coords="195,205,334,289" href="EA373.html" target="_self">
+<area shape="rect" coords="193,109,320,179" href="EA372.html" target="_self">
+</MAP>
+
+	<div class="ObjectTitle">Realization : Class diagram</div>
+	<div class="ObjectDetailsNotes">Diagram for ADLRealization.</div>
+
+</div>
+ 
+</body>
+</html>

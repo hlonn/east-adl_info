@@ -1,0 +1,6 @@
+tocTab[tocTab.length] = new Array("0.10.1.2:1", "", "AttributeQuantificationConstraint", "EARoot/EA10/EA1/EA2/EA483.htm", "175.png", "2", "0", "", "Logical diagram0","{040BF04A-4049-46d1-AA6B-1A278076D06D}");
+tocTab[tocTab.length] = new Array("0.10.1.2:2", "", "«atpPrototype» Attribute", "EARoot/EA10/EA1/EA2/EA486.htm", "5.png", "E212", "0", "", "Class0","{A3212064-0272-4e9a-9D71-4BCC526D7939}");
+tocTab[tocTab.length] = new Array("0.10.1.2:3", "", "AttributeQuantificationConstraint", "EARoot/EA10/EA1/EA2/EA487.htm", "5.png", "E18", "0", "", "Class0","{0B41219F-0A2E-4c62-94C9-4447AF15D554}");
+tocTab[tocTab.length] = new Array("0.10.1.2:4", "", "BehaviorAttributeBinding", "EARoot/EA10/EA1/EA2/EA488.htm", "5.png", "E173", "0", "", "Class0","{899954A2-ACA9-483d-80D8-9C51A2F662C9}");
+tocTab[tocTab.length] = new Array("0.10.1.2:5", "", "LogicalEvent", "EARoot/EA10/EA1/EA2/EA489.htm", "5.png", "E183", "0", "", "Class0","{92B0F679-108F-447a-B0A0-344AC902E290}");
+tocTab[tocTab.length] = new Array("0.10.1.2:6", "", "Quantification", "EARoot/EA10/EA1/EA2/EA490.htm", "5.png", "E241", "0", "", "Class0","{BB9CB34E-1D24-4e5d-BF9F-2F343F2AF5BA}");

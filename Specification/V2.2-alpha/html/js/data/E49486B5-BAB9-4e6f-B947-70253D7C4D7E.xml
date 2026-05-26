@@ -1,0 +1,9 @@
+tocTab[tocTab.length] = new Array("0.3:1", "", "FunctionBehavior", "EARoot/EA3/EA124.htm", "175.png", "15", "0", "", "Logical diagram0","{BFF3D597-FC1C-4a52-95DE-A4CCDD187F3A}");
+tocTab[tocTab.length] = new Array("0.3:2", "", "BehaviorModelOrganization", "EARoot/EA3/EA126.htm", "175.png", "16", "0", "", "Logical diagram0","{3D0F4AB1-E3E0-4aa1-8FE8-39DBD71B4721}");
+tocTab[tocTab.length] = new Array("0.3:3", "", "Behavior", "EARoot/EA3/EA129.htm", "5.png", "E91", "0", "", "Class0","{F91A9B7C-4E8A-493e-A3AC-6EABF3D20BA3}");
+tocTab[tocTab.length] = new Array("0.3:4", "", "Mode", "EARoot/EA3/EA130.htm", "5.png", "E86", "0", "", "Class0","{5780D908-600B-46c6-A660-4416418EF785}");
+tocTab[tocTab.length] = new Array("0.3:5", "", "ModeGroup", "EARoot/EA3/EA131.htm", "5.png", "E89", "0", "", "Class0","{E57AEEAC-2A22-435f-BC2F-90B0FA19BF4C}");
+tocTab[tocTab.length] = new Array("0.3:6", "", "FunctionBehavior", "EARoot/EA3/EA132.htm", "5.png", "E88", "0", "", "Class0","{D49E3D16-69E7-4b31-80FC-ED9CE191F6E9}");
+tocTab[tocTab.length] = new Array("0.3:7", "", "«enumeration» FunctionBehaviorKind", "EARoot/EA3/EA133.htm", "5.png", "E85", "0", "", "Class0","{21843912-5416-40f1-8869-EDB7141D47C7}");
+tocTab[tocTab.length] = new Array("0.3:8", "", "FunctionTrigger", "EARoot/EA3/EA134.htm", "5.png", "E90", "0", "", "Class0","{EE12DCE1-F561-4c7e-A224-C664BB641485}");
+tocTab[tocTab.length] = new Array("0.3:9", "", "«enumeration» TriggerPolicyKind", "EARoot/EA3/EA135.htm", "5.png", "E87", "0", "", "Class0","{8D9684D9-A8C6-4401-81C6-7475F2775149}");

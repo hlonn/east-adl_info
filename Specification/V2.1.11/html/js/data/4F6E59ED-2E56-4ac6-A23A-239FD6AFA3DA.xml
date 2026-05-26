@@ -1,0 +1,8 @@
+tocTab[tocTab.length] = new Array("0.1.9.5:1", "", "PrimitiveTypes", "EARoot/EA1/EA9/EA5/EA404.html", "175.png", "-460416807", "0", "", "Logical diagram0","{19C75D63-760B-410c-92C8-40E7449EF419}");
+tocTab[tocTab.length] = new Array("0.1.9.5:2", "", "«primitive» Boolean", "EARoot/EA1/EA9/EA5/EA406.html", "5.png", "1862940651", "0", "", "Class0","{9365CFD9-2871-41ff-87BF-C275FEACE8C1}");
+tocTab[tocTab.length] = new Array("0.1.9.5:3", "", "«primitive» Float", "EARoot/EA1/EA9/EA5/EA407.html", "5.png", "-701608115", "0", "", "Class0","{49898B10-8A94-41e6-BED2-7F1FAF97751A}");
+tocTab[tocTab.length] = new Array("0.1.9.5:4", "", "«primitive» Identifier", "EARoot/EA1/EA9/EA5/EA408.html", "5.png", "861147080", "0", "", "Class0","{4C96DDE8-BF90-4e35-8377-A8F6149ED921}");
+tocTab[tocTab.length] = new Array("0.1.9.5:5", "", "«primitive» Integer", "EARoot/EA1/EA9/EA5/EA409.html", "5.png", "1558647975", "0", "", "Class0","{AF358DFF-5FE1-4156-8BA0-0797C0B9FA9F}");
+tocTab[tocTab.length] = new Array("0.1.9.5:6", "", "«primitive» Numerical", "EARoot/EA1/EA9/EA5/EA410.html", "5.png", "1426849461", "0", "", "Class0","{8F2F332E-18D3-4797-AACC-4F1249E644E6}");
+tocTab[tocTab.length] = new Array("0.1.9.5:7", "", "«primitive» String", "EARoot/EA1/EA9/EA5/EA411.html", "5.png", "-510736595", "0", "", "Class0","{E1926EE2-68FF-48ff-A194-4B3E069ADD4E}");
+tocTab[tocTab.length] = new Array("0.1.9.5:8", "", "«primitive» Ref", "EARoot/EA1/EA9/EA5/EA412.html", "5.png", "-1679558623", "0", "", "Class0","{405E6B24-05A5-4469-B58F-6A005065B3A5}");

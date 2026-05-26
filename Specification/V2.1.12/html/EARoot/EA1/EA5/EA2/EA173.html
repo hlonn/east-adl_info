@@ -1,0 +1,57 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>UseCase</title>
+<link href="../../../../css/ea.css" rel="stylesheet" type="text/css" />
+<script>
+function initPage(src) {	
+	if(parent==this&&(this.location+"").indexOf('EARoot')!=-1)
+		document.location=(this.location+"").substring(0,(this.location+"").indexOf('EARoot'))+"index"+(this.location+"").substring((this.location+"").lastIndexOf('.'))+"?goto="+((this.location+"").substring((this.location+"").indexOf('EARoot')+7,(this.location+"").lastIndexOf('.')).replace(/\//g,':').replace(/EA/g,""));
+	else
+		parent.initPage(src);
+}
+
+function nameClassifier(name, separator)
+{
+  var str = name;
+  var classifierName;
+  var node = document.getElementById('name_classifier');
+  if(node != null)
+  {
+    classifierName = node.innerHTML;
+  }
+  if(classifierName != "")
+  {
+   str += separator + classifierName;
+  }
+  
+  return str;
+}
+</script>
+</head>
+<body onload="initPage(this);" class="Content">
+<div class="PageBody">
+	
+<img src="EA174.png" usemap="#EA174" border="0" />
+
+<MAP NAME="EA174">
+<area shape="rect" coords="235,22,368,92" href="../../EA9/EA1/EA355.html" target="_self">
+<area shape="rect" coords="422,10,565,98" href="../../EA9/EA1/EA369.html" target="_self">
+<area shape="rect" coords="16,259,122,329" href="EA179.html" target="_self">
+<area shape="rect" coords="10,392,212,462" href="EA177.html" target="_self">
+<area shape="rect" coords="336,393,426,463" href="EA176.html" target="_self">
+<area shape="rect" coords="525,392,615,462" href="EA178.html" target="_self">
+<area shape="rect" coords="407,151,588,212" href="../EA162.html" target="_self">
+<area shape="rect" coords="152,259,627,329" href="EA180.html" target="_self">
+<area shape="rect" coords="47,161,162,204" href="EA175.html" target="_self">
+<area shape="rect" coords="217,153,391,214" href="../../EA9/EA1/EA367.html" target="_self">
+</MAP>
+
+	<div class="ObjectTitle">UseCase : Class diagram</div>
+	<div class="ObjectDetailsNotes">Diagram for UseCase.</div>
+
+</div>
+ 
+</body>
+</html>

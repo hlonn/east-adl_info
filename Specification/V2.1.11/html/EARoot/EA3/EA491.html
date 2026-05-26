@@ -1,0 +1,90 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>BehValue</title>
+<link href="../../css/ea.css" rel="stylesheet" type="text/css" />
+<script>
+function initPage(src) {	
+	if(parent==this&&(this.location+"").indexOf('EARoot')!=-1)
+		document.location=(this.location+"").substring(0,(this.location+"").indexOf('EARoot'))+"index"+(this.location+"").substring((this.location+"").lastIndexOf('.'))+"?goto="+((this.location+"").substring((this.location+"").indexOf('EARoot')+7,(this.location+"").lastIndexOf('.')).replace(/\//g,':').replace(/EA/g,""));
+	else
+		parent.initPage(src);
+}
+
+function nameClassifier(name, separator)
+{
+  var str = name;
+  var classifierName;
+  var node = document.getElementById('name_classifier');
+  if(node != null)
+  {
+    classifierName = node.innerHTML;
+  }
+  if(classifierName != "")
+  {
+   str += separator + classifierName;
+  }
+  
+  return str;
+}
+</script>
+</head>
+<body onload="initPage(this);" class="Content">
+<div class="PageBody">
+	
+<img src="EA492.png" usemap="#EA492" border="0" />
+
+<MAP NAME="EA492">
+<area shape="rect" coords="808,337,921,412" href="../EA1/EA9/EA3/EA395.html" target="_self">
+<area shape="rect" coords="10,55,194,174" href="../EA1/EA1/EA4/EA69.html" target="_self">
+<area shape="rect" coords="123,625,293,705" href="../EA1/EA10/EA1/EA2/EA447.html" target="_self">
+<area shape="rect" coords="728,93,865,172" href="../EA1/EA1/EA4/EA66.html" target="_self">
+<area shape="rect" coords="454,588,589,658" href="../EA1/EA9/EA2/EA383.html" target="_self">
+<area shape="rect" coords="674,597,820,658" href="../EA1/EA9/EA3/EA398.html" target="_self">
+<area shape="rect" coords="641,472,814,539" href="../EA1/EA10/EA1/EA2/EA449.html" target="_self">
+<area shape="rect" coords="467,253,675,293" href="../EA1/EA10/EA1/EA426.html" target="_self">
+<area shape="rect" coords="366,59,633,140" href="../EA1/EA1/EA4/EA64.html" target="_self">
+<area shape="rect" coords="118,199,419,290" href="../EA1/EA10/EA1/EA428.html" target="_self">
+<area shape="rect" coords="197,330,403,412" href="../EA1/EA10/EA1/EA429.html" target="_self">
+<area shape="rect" coords="351,485,500,559" href="../EA1/EA10/EA1/EA430.html" target="_self">
+<area shape="rect" coords="93,478,243,564" href="../EA1/EA10/EA1/EA431.html" target="_self">
+<area shape="rect" coords="483,318,669,400" href="../EA1/EA10/EA1/EA2/EA446.html" target="_self">
+</MAP>
+
+	<div class="ObjectTitle">BehValue : Class diagram</div>
+	<table border="0" cellpadding="0" cellspacing="0" class="ObjectDetails">
+		<tr>
+			<td width="15%" class="ObjectDetailsTopic">Created:</td>
+			<td width="85%" class="ObjectDetailsValue">2013-01-14 13:50:11</td>
+		</tr>
+		<tr>
+			<td width="15%" class="ObjectDetailsTopic">Modified:</td>
+			<td width="85%" class="ObjectDetailsValue">2013-01-14 17:24:39</td>
+		</tr>
+		<tr style="padding-top: 10px;">
+			<td width="15%" class="ObjectDetailsTopic"><img src="../../images/plus03.gif" align="absmiddle" id="proj" onclick="parent.toggleData(this.id)" />Project:</td>
+			<td width="85%" class="ObjectDetailsValue"></td>			
+		</tr>
+		<tr id="proj00" style="display: none;">
+			<td width="15%" class="ObjectDetailsTopic" style="padding-left: 18px;">Author:</td>
+			<td width="85%" class="ObjectDetailsValue">yt30282</td>
+		</tr>
+		<tr id="proj01" style="display: none;">
+			<td width="15%" class="ObjectDetailsTopic" style="padding-left: 18px;">Version:</td>
+			<td width="85%" class="ObjectDetailsValue">1.0</td>
+		</tr>
+		<tr>
+			<td width="15%" class="ObjectDetailsTopic"><img src="../../images/plus03.gif" align="absmiddle" id="adv" onclick="parent.toggleData(this.id)" />Advanced:</td>
+			<td width="85%" class="ObjectDetailsValue"></td>			
+		</tr>
+		<tr id="adv00" style="display: none;">
+			<td width="15%" class="ObjectDetailsTopic" style="padding-left: 18px;">ID:</td>
+			<td width="85%" class="ObjectDetailsValue">{CABFA5F5-DB12-40a0-8732-C811F191F4D7}</td>
+		</tr>
+	</table>
+	
+</div>
+ 
+</body>
+</html>

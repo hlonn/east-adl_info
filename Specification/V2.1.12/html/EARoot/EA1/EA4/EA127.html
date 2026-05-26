@@ -1,0 +1,59 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>ConfigurationModeling</title>
+<link href="../../../css/ea.css" rel="stylesheet" type="text/css" />
+<script>
+function initPage(src) {	
+	if(parent==this&&(this.location+"").indexOf('EARoot')!=-1)
+		document.location=(this.location+"").substring(0,(this.location+"").indexOf('EARoot'))+"index"+(this.location+"").substring((this.location+"").lastIndexOf('.'))+"?goto="+((this.location+"").substring((this.location+"").indexOf('EARoot')+7,(this.location+"").lastIndexOf('.')).replace(/\//g,':').replace(/EA/g,""));
+	else
+		parent.initPage(src);
+}
+
+function nameClassifier(name, separator)
+{
+  var str = name;
+  var classifierName;
+  var node = document.getElementById('name_classifier');
+  if(node != null)
+  {
+    classifierName = node.innerHTML;
+  }
+  if(classifierName != "")
+  {
+   str += separator + classifierName;
+  }
+  
+  return str;
+}
+</script>
+</head>
+<body onload="initPage(this);" class="Content">
+<div class="PageBody">
+	
+<img src="EA128.png" usemap="#EA128" border="0" />
+
+<MAP NAME="EA128">
+<area shape="rect" coords="49,384,193,454" href="../EA9/EA1/EA369.html" target="_self">
+<area shape="rect" coords="181,250,303,302" href="EA141.html" target="_self">
+<area shape="rect" coords="13,252,144,312" href="EA131.html" target="_self">
+<area shape="rect" coords="27,154,155,200" href="EA136.html" target="_self">
+<area shape="rect" coords="512,199,602,242" href="EA138.html" target="_self">
+<area shape="rect" coords="513,142,724,183" href="EA145.html" target="_self">
+<area shape="rect" coords="503,10,683,85" href="../EA1/EA2/EA38.html" target="_self">
+<area shape="rect" coords="31,82,158,126" href="EA137.html" target="_self">
+<area shape="rect" coords="244,138,390,187" href="EA134.html" target="_self">
+<area shape="rect" coords="513,390,660,442" href="EA133.html" target="_self">
+<area shape="rect" coords="371,263,543,333" href="EA135.html" target="_self">
+<area shape="rect" coords="276,378,431,456" href="EA132.html" target="_self">
+</MAP>
+
+	<div class="ObjectTitle">ConfigurationModeling : Class diagram</div>
+	<div class="ObjectDetailsNotes">Diagram depicting the elements for configuration modeling.</div>
+
+</div>
+ 
+</body>
+</html>

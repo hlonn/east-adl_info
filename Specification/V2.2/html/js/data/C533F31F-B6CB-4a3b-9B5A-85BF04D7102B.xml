@@ -1,0 +1,2 @@
+tocTab[tocTab.length] = new Array("0.2.1:1", "", "ClampConnector", "EARoot/EA2/EA1/EA119.htm", "175.png", "3", "0", "", "Logical diagram0","{0A08A95A-A551-413d-836E-48CB4D9AF362}");
+tocTab[tocTab.length] = new Array("0.2.1:2", "", "«instanceRef» ClampConnector_port", "EARoot/EA2/EA1/EA122.htm", "5.png", "E89", "0", "", "Class0","{47DA8018-BBB3-4133-976D-95FD0AEBA2CE}");

@@ -1,0 +1,5 @@
+AuthName "Enter user name and then password."
+ AuthType Basic
+ AuthUserFile /customers/2/1/8/czqtmieay/webroots/www/repository/uploads/.htpasswd
+ AuthGroupFile /dev/null 
+ require valid-user 

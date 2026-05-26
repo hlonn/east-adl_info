@@ -1,0 +1,8 @@
+tocTab[tocTab.length] = new Array("0.5.2:1", "", "UseCase", "EARoot/EA5/EA2/EA187.htm", "175.png", "25", "0", "", "Logical diagram0","{5C5DEAF7-A37F-4eb9-BDD8-2C677847647C}");
+tocTab[tocTab.length] = new Array("0.5.2:2", "", "Interact", "EARoot/EA5/EA2/EA190.htm", "5.png", "E342", "0", "", "Class0","{4183818C-273F-426f-A11D-C432C902C4DF}");
+tocTab[tocTab.length] = new Array("0.5.2:3", "", "Actor", "EARoot/EA5/EA2/EA191.htm", "5.png", "E128", "0", "", "Class0","{DCD6B253-474B-4fba-8991-1A07861F5917}");
+tocTab[tocTab.length] = new Array("0.5.2:4", "", "Extend", "EARoot/EA5/EA2/EA192.htm", "5.png", "E127", "0", "", "Class0","{2AD76CCF-3366-4e84-B697-8804146E2920}");
+tocTab[tocTab.length] = new Array("0.5.2:5", "", "ExtensionPoint", "EARoot/EA5/EA2/EA193.htm", "5.png", "E124", "0", "", "Class0","{021DB515-A163-4273-93C1-89CFDD95E0B0}");
+tocTab[tocTab.length] = new Array("0.5.2:6", "", "Include", "EARoot/EA5/EA2/EA194.htm", "5.png", "E125", "0", "", "Class0","{25607FCA-9F63-4d8b-9F9B-FCF79200D3C8}");
+tocTab[tocTab.length] = new Array("0.5.2:7", "", "RedefinableElement", "EARoot/EA5/EA2/EA195.htm", "5.png", "E129", "0", "", "Class0","{E171A705-D2D0-445d-B752-A3990AFA7A3A}");
+tocTab[tocTab.length] = new Array("0.5.2:8", "", "UseCase", "EARoot/EA5/EA2/EA196.htm", "5.png", "E126", "0", "", "Class0","{2A1AB0FC-F92F-4954-BA09-3104239329F2}");

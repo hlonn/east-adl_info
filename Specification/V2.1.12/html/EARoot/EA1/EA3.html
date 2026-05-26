@@ -1,0 +1,62 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>DomainModel</title>
+<link href="../../css/ea.css" rel="stylesheet" type="text/css" />
+<script>
+function initPage(src) {	
+	if(parent==this&&(this.location+"").indexOf('EARoot')!=-1)
+		document.location=(this.location+"").substring(0,(this.location+"").indexOf('EARoot'))+"index"+(this.location+"").substring((this.location+"").lastIndexOf('.'))+"?goto="+((this.location+"").substring((this.location+"").indexOf('EARoot')+7,(this.location+"").lastIndexOf('.')).replace(/\//g,':').replace(/EA/g,""));
+	else
+		parent.initPage(src);
+}
+
+function nameClassifier(name, separator)
+{
+  var str = name;
+  var classifierName;
+  var node = document.getElementById('name_classifier');
+  if(node != null)
+  {
+    classifierName = node.innerHTML;
+  }
+  if(classifierName != "")
+  {
+   str += separator + classifierName;
+  }
+  
+  return str;
+}
+</script>
+</head>
+<body onload="initPage(this);" class="Content">
+<div class="PageBody">
+	
+<img src="EA4.png" usemap="#EA4" border="0" />
+
+<MAP NAME="EA4">
+<area shape="rect" coords="399,316,542,353" href="./EA6/EA2/EA236.html" target="_self">
+<area shape="rect" coords="209,232,339,282" href="./EA6/EA201.html" target="_self">
+<area shape="rect" coords="209,317,339,426" href="EA16.html" target="_self">
+<area shape="rect" coords="572,174,723,210" href="./EA7/EA1/EA281.html" target="_self">
+<area shape="rect" coords="399,372,550,408" href="./EA6/EA1/EA213.html" target="_self">
+<area shape="rect" coords="399,76,550,112" href="./EA5/EA3/EA181.html" target="_self">
+<area shape="rect" coords="563,260,773,374" href="./EA9/EA1/EA363.html" target="_self">
+<area shape="rect" coords="11,15,153,219" href="EA3.html" target="_self">
+<area shape="rect" coords="399,10,550,46" href="./EA5/EA2/EA173.html" target="_self">
+<area shape="rect" coords="571,111,722,147" href="./EA7/EA3/EA324.html" target="_self">
+<area shape="rect" coords="399,200,550,236" href="./EA7/EA4/EA329.html" target="_self">
+<area shape="rect" coords="399,256,550,292" href="./EA7/EA2/EA291.html" target="_self">
+<area shape="rect" coords="209,131,344,203" href="./EA7/EA264.html" target="_self">
+<area shape="rect" coords="209,31,344,93" href="./EA5/EA146.html" target="_self">
+<area shape="rect" coords="10,279,181,391" href="EA8.html" target="_self">
+</MAP>
+
+	<div class="ObjectTitle">DomainModel : Package diagram</div>
+	<div class="ObjectDetailsNotes">Packages in the EAST-ADL domain model.</div>
+
+</div>
+ 
+</body>
+</html>
